@@ -18,7 +18,7 @@ Return conditions:
 * 2) use skill
 * 3) wait
 * 4) run //sometimes run will be unavailable depending on game context
-   -loop for choice 1,2,3,4:
+    * loop for choice 1,2,3,4:
 
 + if (choice == 1) //attack
    BattleActor = SelectEnemy(enemy);
