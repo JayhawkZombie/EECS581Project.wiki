@@ -9,6 +9,7 @@ turn 1(BattleActor Ally [will come from queue of good guys]) = good guy decision
 -int choice = int displaychoices();
 -DisplayChoice() = displays the character options: 1) attack, 2) use skill, 3) wait, 4) run [sometimes run will be unavailable depending on game context]
 -loop for choice 1,2,3,4:
+
 -if (choice == 1) //attack
 BattleActor = SelectEnemy(enemy);
 a.takeDamage(b.attackDamage); a = the enemy that's taking damage, b = ally's damage
