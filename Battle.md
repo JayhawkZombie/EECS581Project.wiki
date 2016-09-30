@@ -9,9 +9,9 @@ Return conditions:
 * 1 = success
 * 2 = run away
 
-//Ally from an array of good guys
 ##turn 1(BattleActor Ally)
-* good guy decisions are made by player
+* Ally from an array of good guys
+* good guy decisions are made by player here
 * int choice = int displaychoices();
 ###DisplayChoice() = displays the character options:
 * 1) attack
