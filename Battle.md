@@ -1,6 +1,8 @@
 
-Battle Actor[] = array of 4 for allies
-Battle Actor[] = array of 4 for enemies
+* Battle Actor[]
+    * array of 4 for allies
+* Battle Actor[]
+    * array of 4 for enemies
 
 #run()
 When you call battle, you return an int run() which will hold the whole battle
