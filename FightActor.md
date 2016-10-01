@@ -27,7 +27,11 @@ Basically a FightActor is just an actor that will be involved with battle
   * The amount that the User Regenerates each turn
 * bool skillset[i]
   * Quantity i will be the number of possible skills. Each index begins by being set to false
-
+* int level
+  * the level of the actor
+* int exp
+  * For enemies this is the exp that will be gained by killing them
+  * For allies this is the exp that will be needed for levelling up
 #functions
 
 ##virtual bool TakeDamage(const Damage recieved) = 0
@@ -35,6 +39,12 @@ Basically a FightActor is just an actor that will be involved with battle
 
 ##virtual Damage baseDamage() = 0
 * Every derived type from this class should have a base damage that it deals to opponents
+
+##virtual bool Levelup()=0
+* Levels up the actor if exp>1000 and subtracts 1000 from exp
+
+##virtual bool gainExp()=0
+* Adds to the actors exp
 
 ##bool isAlive() const
 *  Returns a boolean: true if the actor is alive, false else. This gets checked by the Battle class to see if this character gets loaded into the m_turnQueue and when they check isBattleOver()
