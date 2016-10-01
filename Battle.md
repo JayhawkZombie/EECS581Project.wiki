@@ -5,6 +5,7 @@
 Before Battle can work properly, it needs 
 * Skill
 * Party
+* FightActor
 to be working properly
 
 #Member Variables
@@ -67,9 +68,15 @@ It returns one of three ints:
 ##turn 2()
 access the bad guy's AI to determine his action
 
+##bool isBattleOver()
+returns true if the battle is over, false else -should be checked after each turn
+
 ##Queue BattleQueue(considts of Battle Actors)
 determines move order. Turn order alternates between the Allies and the Enemies. Which team goes first should be determined by a coin flip. Assuming the allies go first the queue should function such that if the array m_allies.content has four members: a1,a2, a3, a4, and the m_enemies.content has four members: e1,e2,e3,e4 the move order would be: a1,e1,a2,e2,a3,e3,a4.e4,a1,e1,e2 etc.. whereas if there were only two enemies the move order would be: a1,e1,a2,e2,a3,e1,a4,e2. The weakness of this kind of moveorder structure is that if one team has only one character they have an unequal amount of strikes per person. But this is the basic structure we want to begin with.
 
 # Cooresponding Java version
 Charles asked that I link the old java version, and I will but I would also like to say that it is not an example of great coding, and I didn't write it. Our Battle class should be modular so its easy to read and were dealing with teams of enemies, not just a single enemy on a different enemy, but if you want to look at it, here's the link:
 [Old Version](https://github.com/austinBailey5624/GenericRPGConsole/blob/master/GenericRPG/src/ver0/Battle.java)
+
+#Future Plans
+After the battlequeue is implemented, if we have time I'd like to extend the battle class to allow for faster characters to attack more quickly than slower characters, and allow larger teams to have a cooresponding advantage over smaller groups (because using the Queue way with one v four allows the one four turns per the four's four turns, which doesn't make sense) An example of a game utilizing this approach if you dont understand what I mean is here: [Monster's Den](http://www.kongregate.com/games/garin/monsters-den-chronicles?acomplete=monsters+den)
