@@ -33,6 +33,9 @@ Basically a FightActor is just an actor that will be involved with battle
 ##virtual bool TakeDamage(const Damage recieved) = 0
 * This is the function that will handle recieving damage from any source, returns true if the character died false else
 
+##virtual Damage baseDamage() = 0
+* Every derived type from this class should have a base damage that it deals to opponents
+
 ##bool isAlive() const
 *  Returns a boolean: true if the actor is alive, false else. This gets checked by the Battle class to see if this character gets loaded into the m_turnQueue and when they check isBattleOver()
 
