@@ -1,10 +1,26 @@
+#Extends 
+* does not derive from a parent function
+#Dependencies
+Before Battle can work properly, it needs 
+* Skill
+* Party
+to be working properly
 
-* Battle Actor[]
+#Member Variables
+
+* Party m_allies
     * array of 4 for allies
-* Battle Actor[]
+* Party m_enemies
     * array of 4 for enemies
+* Queue<battleActors> m_turnQueue
 
-#run()
+* bool m_canEscape
+ * This boolean controls if the allies can escape
+
+#Functions
+
+##run()
+run is the encapsulating method that calls all of the other methods and determine
 When you call battle, you return an int run() which will hold the whole battle
 Return conditions:
 * 0 = failure
@@ -15,11 +31,12 @@ Return conditions:
 * Ally from an array of good guys
 * good guy decisions are made by player here
 * int choice = int displaychoices();
+
 ###DisplayChoice() = displays the character options:
 * 1) attack
 * 2) use skill
 * 3) wait
-* 4) run //sometimes run will be unavailable depending on game context
+* 4) escape //sometimes escape will be unavailable depending on game context (boss fights etc)
     * loop for choice 1,2,3,4:
 
 + if (choice == 1) //attack
@@ -40,6 +57,8 @@ Return conditions:
    check average of all Ally's level vs average of all Enemy's level
    if level difference is 5 where enemy > ally, 60% chance of leaving
    % of leaving on run = 10+10*(average level difference)
+
+
 
 ##turn 2()
 access the bad guy's AI to determine his action
