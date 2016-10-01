@@ -19,6 +19,12 @@
   * This array holds the status damage done by each attack. The text file cooresponding to what each status does can be found here: [Statuses](https://github.com/austinBailey5624/MonsterMaster/blob/master/StatusLookup.txt)
 
 #Functions
-* Just Constructor/Destructor/Getters/Setters
+Just Constructor/Destructor/Getters/Setters
+
+#Cooresponding Java File
+None
+
+#Future Plans
+None
 -----
 [Home](https://github.com/JayhawkZombie/EECS581Project/wiki/Home)
