@@ -53,6 +53,7 @@ Basically a FightActor is just an actor that will be involved with battle
 
 #Cooresponding Java version
 1.[GenericRPG](https://github.com/austinBailey5624/GenericRPGConsole/blob/master/GenericRPG/src/ver0/Actor.java)
+
 2.[MonsterMaster](https://github.com/austinBailey5624/MonsterMaster/blob/master/MonsterMaster/src/ver0/Actor.java)
 
 #FuturePlans
