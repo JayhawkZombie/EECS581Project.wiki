@@ -4,3 +4,5 @@ Right now our focus is keeping the programming team all on the same page, but we
 
 
 # Classes
+[Battle](https://github.com/JayhawkZombie/EECS581Project/wiki/Battle)
+[BattleActor](https://github.com/JayhawkZombie/EECS581Project/wiki/Battle-Actor)
