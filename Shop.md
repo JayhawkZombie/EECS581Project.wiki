@@ -8,7 +8,9 @@ Nothing
 
 ##Dependencies
 * Item and derived classes
+  * Because were selling Items
 * Party
+  * Need to access Party Inventory/gold
 
 ##MemberVariables
 *int m_gold //how much money the shop has
