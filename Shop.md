@@ -2,10 +2,14 @@
 
 ##Abstract
 The shop is where we buy and sell items. The basic implementation will check to see if the purchase you request is possible(if you have enough money) and on the selling side will check to see if the shop has enough money
+
 ##Derived From
 Nothing
+
 ##Dependencies
-*Item and derived classes
+* Item and derived classes
+* Party
+
 ##MemberVariables
 *int m_gold //how much money the shop has
 *Item[] m_inventory //How much inventory the shop has
