@@ -53,5 +53,9 @@ None
 ##JavaVersion
 The [Java Version](https://github.com/austinBailey5624/MonsterMaster/blob/master/MonsterMaster/src/ver0/MonsterType.java) Did a lot of stuff that was unnecessary, so we're scaling back from there
 
+##Note
+It looks like a lot of member variables and not a lot of methods - and it is - because this is what the monster will lookup when its evolving/ doing a lot of other things
+
 ##Future Plans
-Its all about designing them - making sure they have sprites etc
+Its all about designing them - making sure they have sprites etc.
+I may put all of the sprites for the monsters here and then have the monsters lookup the sprites from their corresponding MonsterType to keep things simple
