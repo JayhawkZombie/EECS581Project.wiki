@@ -44,9 +44,10 @@ None
   * First Dimension is m_primary
   * Second Dimension is m_secondary
   * Third Dimension is m_EvolutionStage
+
 ##Functions
 * getters - no setters, we don't want to alter these outside of the class
-* PopluateFromFile
+* PopluateFromFile()
   * reads all of the information about the monsters from file
 
 ##Future Plans
