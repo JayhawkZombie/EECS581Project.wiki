@@ -34,3 +34,6 @@ Game
 * Monster Classes
   * [Monster](https://github.com/JayhawkZombie/EECS581Project/wiki/Monster)
   * [MonsterType](https://github.com/JayhawkZombie/EECS581Project/wiki/MonsterType)
+* Movement Classes
+  * [Map](https://github.com/JayhawkZombie/EECS581Project/wiki/Map)
+  * [Terrain](https://github.com/JayhawkZombie/EECS581Project/wiki/Terrain)
