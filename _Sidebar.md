@@ -31,3 +31,6 @@ Game
   * [Useable](https://github.com/JayhawkZombie/EECS581Project/wiki/Weapon)
   * [QuestItem](https://github.com/JayhawkZombie/EECS581Project/wiki/QuestItem): unimplemented
   * [Shop](https://github.com/JayhawkZombie/EECS581Project/wiki/Shop)
+* Monster Classes
+  * [Monster](https://github.com/JayhawkZombie/EECS581Project/wiki/Monster)
+  * [MonsterType](https://github.com/JayhawkZombie/EECS581Project/wiki/MonsterType)
