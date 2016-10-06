@@ -44,6 +44,10 @@ Right now our focus is keeping the programming team all on the same page, but we
   * [QuestItem](https://github.com/JayhawkZombie/EECS581Project/wiki/QuestItem) : Dead link to be implemented later
 * [Shop](https://github.com/JayhawkZombie/EECS581Project/wiki/Shop)
 
+##Monster Classes
+* [Monster](https://github.com/JayhawkZombie/EECS581Project/wiki/Monster)
+* [MonserType](https://github.com/JayhawkZombie/EECS581Project/wiki/MonsterType)
+
 ##Travel Classes
 * [Terrain](https://github.com/JayhawkZombie/EECS581Project/wiki/Terrain)
 * [Map](https://github.com/JayhawkZombie/EECS581Project/wiki/Map)
