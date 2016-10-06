@@ -3,6 +3,8 @@ Engine
 * [BaseUIElement](https://github.com/JayhawkZombie/EECS581Project/wiki/BaseUIElement)  
 * [EventHandler](https://github.com/JayhawkZombie/EECS581Project/wiki/EventHandler)  
 * [Rendering](https://github.com/JayhawkZombie/EECS581Project/wiki/Rendering)  
+* [Resource Manager](https://github.com/JayhawkZombie/EECS581Project/wiki/Resource-Manager)
+
 
 Game
 * [Battle](https://github.com/JayhawkZombie/EECS581Project/wiki/Battle)
