@@ -1,10 +1,16 @@
 Engine  
-* [BaseEngineInterface](https://github.com/JayhawkZombie/EECS581Project/wiki/BaseEngineInterface)  
-* [BaseUIElement](https://github.com/JayhawkZombie/EECS581Project/wiki/BaseUIElement)  
-* [EventHandler](https://github.com/JayhawkZombie/EECS581Project/wiki/EventHandler)  
-* [Rendering](https://github.com/JayhawkZombie/EECS581Project/wiki/Rendering)  
-* [Resource Manager](https://github.com/JayhawkZombie/EECS581Project/wiki/Resource-Manager)  
-* [Main Game Loop](https://github.com/JayhawkZombie/EECS581Project/wiki/Main-Game-Loop)
+* Main Engine  
+  - [SFEngine](https://github.com/JayhawkZombie/EECS581Project/wiki/Engine)
+  - [Main Game Loop](https://github.com/JayhawkZombie/EECS581Project/wiki/Main-Game-Loop)  
+* Base Classes  
+  - [BaseEngineInterface](https://github.com/JayhawkZombie/EECS581Project/wiki/BaseEngineInterface)  
+  - [BaseUIElement](https://github.com/JayhawkZombie/EECS581Project/wiki/BaseUIElement)  
+* Event Handling   
+  - [EventHandler](https://github.com/JayhawkZombie/EECS581Project/wiki/EventHandler)   
+* Rendering  
+  - [Rendering](https://github.com/JayhawkZombie/EECS581Project/wiki/Rendering)  
+* Resource Management   
+  - [Resource Manager](https://github.com/JayhawkZombie/EECS581Project/wiki/Resource-Manager)   
 
 
 Game
