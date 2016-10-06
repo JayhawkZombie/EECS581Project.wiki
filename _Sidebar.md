@@ -16,11 +16,11 @@ Game
   * [MainCharacter](https://github.com/JayhawkZombie/EECS581Project/wiki/MainCharacter)
   * [Companion](https://github.com/JayhawkZombie/EECS581Project/wiki/Companion)
   * [HumanEnemy](https://github.com/JayhawkZombie/EECS581Project/wiki/HumanEnemy)
-  * [Party](https://github.com/JayhawkZombie/EECS581Project/wiki/Party): Contains 4 FightActors
+  * [Party](https://github.com/JayhawkZombie/EECS581Project/wiki/Party)
 * Item Classes
   * [Item](https://github.com/JayhawkZombie/EECS581Project/wiki/Item)
   * [Weapon](https://github.com/JayhawkZombie/EECS581Project/wiki/Weapon)
   * [Armor](https://github.com/JayhawkZombie/EECS581Project/wiki/Weapon)
   * [Useable](https://github.com/JayhawkZombie/EECS581Project/wiki/Weapon)
-  * [QuestItem](https://github.com/JayhawkZombie/EECS581Project/wiki/QuestItem) : Dead link to be implemented later
+  * [QuestItem](https://github.com/JayhawkZombie/EECS581Project/wiki/QuestItem): unimplemented
   * [Shop](https://github.com/JayhawkZombie/EECS581Project/wiki/Shop)
