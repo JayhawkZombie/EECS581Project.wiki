@@ -49,16 +49,29 @@ Or you can use Lambas, which I think look a lot cleaner
 In any case, use BindCallback to bind a function pointer to be called when a specific event occurs (and an engine level above yours hasn't already consumed that event)  
 
 Callbacks that can be rebound:  
-* ftnCallback_MouseMovement    
+* ftnCallback_MouseMovement   
+    - Signature: `void SomeName(const sf::Vector2f &position)`   
 * ftnCallback_MouseOver  
+      - Signature: `void SomeName(const sf::Vector2f &position)`  
 * ftnCallback_MouseExit  
+    - Signature: `void SomeName(const sf::Vector2f &position)`  
 * ftnCallback_MousePress  
+    - Signature: `void SomeName(const sf::Vector2f &position, const sf::Mouse::Button &which)`    
 * ftnCallback_MouseRelease  
+    - Signature: `void SomeName(const sf::Vector2f &position, const sf::Mouse::Button &which)`  
 * ftnCallback_MouseScroll  
+    - Signature: `void SomeName(const sf::Vector2f &position)`  
 * ftnCallback_KeyPress  
+    - Signature: `void SomeName(const sf::Keyboard::Key &which)`  
 * ftnCallback_KeyRelease  
+    - Signature: `void SomeName(const sf::Keyboard::Key &which)`  
 * ftnCallback_TextEntered  
+    - Signature: `void SomeName(const sf::Keyboard::Key &which)`  
 * ftnCallback_WindowClosed  
+    - Signature: `void SomeName()`
 * ftnCallback_WindowResized  
+    - Signature: `void SomeName()`  
 
-In addition, there are member methods in the event handler class that are called by the engine itself, which cannot be rebound.  These methods are a way for the event handler to do something it needs to in addition to allowing custom behavior.  For game objects in a level, none will ever need to use those methods.  By default, those methods will simply invoke the callbacks that were bound for custom behavior and do nothing else.  
+In addition, there are member methods in the event handler class that are called by the engine itself, which cannot be rebound.  These methods are a way for the event handler to do something it needs to in addition to allowing custom behavior.  For game objects in a level, none will ever need to use those methods.  By default, those methods will simply invoke the callbacks that were bound for custom behavior and do nothing else.  But those methods have the same signature as the callbacks listed above.  The only difference is that the ones above are function objects, and can thus be rebound to refer to any function you wish that matches its signature, whereas the others are member functions of the class.  
+
+If you rebind one of those, the function you bind it to MUST match the signature above exactly, including `const` and `&`.  
