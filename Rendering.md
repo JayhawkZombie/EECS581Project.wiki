@@ -19,7 +19,8 @@ Each method also contains a different version with a second parameter taking a s
     Render::RenderSFDrawable(sf::Drawable *ptr, const sf::FloatRect &bounds)  
 
 To utilize these methods, include the `SFEngine/Source/Headers/Render/Render.h` file, and pass a pointer to the primitive that you wish to draw.  For example:  
-    sf::RectangleShape myShape;
+
+    sf::RectangleShape myShape;  
     //...Do stuff, set its size, color, etc
     Render::RenderShape(&myShape);  
 
