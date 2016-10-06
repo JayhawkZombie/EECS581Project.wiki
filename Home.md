@@ -9,6 +9,7 @@ Right now our focus is keeping the programming team all on the same page, but we
 * [Battle](https://github.com/JayhawkZombie/EECS581Project/wiki/Battle)
 * [FightActor](https://github.com/JayhawkZombie/EECS581Project/wiki/FightActor)
 * [Damage](https://github.com/JayhawkZombie/EECS581Project/wiki/Damage)
+* [Skill](https://github.com/JayhawkZombie/EECS581Project/wiki/Skill)
 
 ##Character Classes
 * [HumanActor](https://github.com/JayhawkZombie/EECS581Project/wiki/HumanActor)
