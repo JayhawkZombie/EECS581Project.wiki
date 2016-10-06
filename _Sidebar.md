@@ -2,6 +2,7 @@ Engine
 * [BaseEngineInterface](https://github.com/JayhawkZombie/EECS581Project/wiki/BaseEngineInterface)  
 * [BaseUIElement](https://github.com/JayhawkZombie/EECS581Project/wiki/BaseUIElement)  
 * [EventHandler](https://github.com/JayhawkZombie/EECS581Project/wiki/EventHandler)  
+* [Rendering](https://github.com/JayhawkZombie/EECS581Project/wiki/Rendering)  
 
 Game
 * [Battle](https://github.com/JayhawkZombie/EECS581Project/wiki/Battle)
