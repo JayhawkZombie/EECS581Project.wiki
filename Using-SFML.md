@@ -66,7 +66,7 @@ If we want to render, we can create an instance of any class derived from SFDraw
     window.draw(shape);  
     window.display();  
 
-Window.draw(...) will write to the frame buffer, but will not cause `glSwapBuffers` to be swapped, which will not cause the frame being drawn to the screen to be updated.  Calling Window.display() will actually make the screen be updated with the most recently updated frame buffer.  
+Window.draw(...) will write to the frame buffer, but will not cause `glSwapBuffers` to be called, which will not cause the frame being drawn to the screen to be updated.  Calling Window.display() will actually make the screen be updated with the most recently updated frame buffer.  
 
 ###Rendering with textures  
 A texture is nothing but an image.  A texture can be applied to a primitive, like `sf::RectangleShape`, quite easily.  You also do not have to use the entire texture.  You can specify a portion of the texture to apply to the shape, but the region you specify will cover the entire primitive.  
