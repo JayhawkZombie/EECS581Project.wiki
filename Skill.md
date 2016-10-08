@@ -4,8 +4,8 @@ The skills are executed during fights to damage/debuff opponents or heal/buff al
 ##DerivesFrom
 Does not derive from anything
 
-##Dependencies
-* BattleActor
+##Relationships
+* BattleActor is Composed of Skill(s)
 
 ##Member Variables
 * std::string m_name;
