@@ -33,6 +33,7 @@ Right now our focus is keeping the programming team all on the same page, but we
 * [Skill](https://github.com/JayhawkZombie/EECS581Project/wiki/Skill)
 
 ##Character Classes
+* [RPGActor](https://github.com/JayhawkZombie/EECS581Project/wiki/RPGActor
 * [HumanActor](https://github.com/JayhawkZombie/EECS581Project/wiki/HumanActor)
   * [MainCharacter](https://github.com/JayhawkZombie/EECS581Project/wiki/MainCharacter)
   * [Companion](https://github.com/JayhawkZombie/EECS581Project/wiki/Companion)
