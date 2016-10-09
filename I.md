@@ -1,12 +1,13 @@
 #Abstract
-Item is the base class for all of the items. Its member variables include m_name m_discription and m_value
+Item is the base class for all of the items. Its member variables include m_name m_discription and m_value, there should 
+be no instances of Item created except for testing purposes. In the implementation, Item was renamed RPGItem because Visual Studio threw a fit
 
 #Derived From
 None
 
 #Member Variables
 * m_name: The name of the item
-* m_description: The discription of the item
+* m_description: The description of the item
 * m_value: The value of the item
 * m_id: The index of this item in the inventory array
 
