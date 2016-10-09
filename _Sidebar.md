@@ -28,7 +28,7 @@ Game
   * [HumanEnemy](https://github.com/JayhawkZombie/EECS581Project/wiki/HumanEnemy)
   * [Party](https://github.com/JayhawkZombie/EECS581Project/wiki/Party)
 * Item Classes
-  * [Item](https://github.com/JayhawkZombie/EECS581Project/wiki/Item)
+  * [RPGItem](https://github.com/JayhawkZombie/EECS581Project/wiki/RPGItem)
   * [Weapon](https://github.com/JayhawkZombie/EECS581Project/wiki/Weapon)
   * [Armor](https://github.com/JayhawkZombie/EECS581Project/wiki/Weapon)
   * [Useable](https://github.com/JayhawkZombie/EECS581Project/wiki/Weapon)
