@@ -1,5 +1,6 @@
 Engine  
 * [Using SFML](https://github.com/JayhawkZombie/EECS581Project/wiki/Using-SFML)   
+* [Using/Running The Engine](https://github.com/JayhawkZombie/EECS581Project/wiki/Installing-&-Running-The-Engine)  
 * Main Engine  
   - [SFEngine](https://github.com/JayhawkZombie/EECS581Project/wiki/Engine)
   - [Main Game Loop](https://github.com/JayhawkZombie/EECS581Project/wiki/Main-Game-Loop)  
