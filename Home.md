@@ -4,6 +4,7 @@ Right now our focus is keeping the programming team all on the same page, but we
 
 # Engine  
 [Using SFML](https://github.com/JayhawkZombie/EECS581Project/wiki/Using-SFML)   
+[Using/Running The Engine](https://github.com/JayhawkZombie/EECS581Project/wiki/Installing-&-Running-The-Engine)  
 ##Base Classes  
 * [BaseEngineInterface](https://github.com/JayhawkZombie/EECS581Project/wiki/BaseEngineInterface)  
 * [BaseUIElement](https://github.com/JayhawkZombie/EECS581Project/wiki/BaseUIElement)  
