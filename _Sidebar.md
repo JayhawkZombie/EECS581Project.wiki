@@ -32,8 +32,8 @@ Game
 * Item Classes
   * [RPGItem](https://github.com/JayhawkZombie/EECS581Project/wiki/RPGItem)
   * [Weapon](https://github.com/JayhawkZombie/EECS581Project/wiki/Weapon)
-  * [Armor](https://github.com/JayhawkZombie/EECS581Project/wiki/Weapon)
-  * [Useable](https://github.com/JayhawkZombie/EECS581Project/wiki/Weapon)
+  * [Armor](https://github.com/JayhawkZombie/EECS581Project/wiki/Armor)
+  * [Useable](https://github.com/JayhawkZombie/EECS581Project/wiki/Useable)
   * [QuestItem](https://github.com/JayhawkZombie/EECS581Project/wiki/QuestItem): unimplemented
   * [Shop](https://github.com/JayhawkZombie/EECS581Project/wiki/Shop)
 * Monster Classes
