@@ -3,15 +3,15 @@ Though we may customize the main character later, right now he is male and with 
 
 
 ##Opening 
-Borne from fire,
+At the end of the age,
 Seven stars will fall,
 into the hands of men.
-At the end of the age, 
-a mere mortal rises,
+At the beginning of the next, 
+a mere mortal will rise,
 to forge a new world with his will.
 A fate-chosen human,
 borne from the dirt,
-holds the fate of us all in his hand.
+will hold the fate of us all in his hand.
 ##Story
 The main character wakes up to go downstairs and see his older brother John arguing with his father, over the Johns desire to go live in the city, and the father's desire for him to stay and help with the farm, as well as the father paying for reading lessons for the main character, but not for him. During the ensuing scene, John mocks the main character for being a sleepy head and then goes off to do chores. The father then tells the main character to take some money and go to the store for the family on the way home from his lessons with Brom, the town storyteller (yes, this is a reference to Eragon). Brom then introduces the character to some of the lore of the universe, teaching them to copy words from some of his books.
 * Erebius, master of all, bearer of the seven stars, who once unified a broken world by ascending and bringing down the word of the gods, who years later destroyed the book he had written, 
