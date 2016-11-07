@@ -30,7 +30,9 @@ Right now our focus is keeping the programming team all on the same page, but we
 * [ClickButton](https://github.com/JayhawkZombie/EECS581Project/wiki/ClickButton)
 
 
-# Game Classes
+***
+
+# Game Mechanics
 
 ##Fight Classes
 * [Battle](https://github.com/JayhawkZombie/EECS581Project/wiki/Battle)
@@ -62,3 +64,8 @@ Right now our focus is keeping the programming team all on the same page, but we
 * [Terrain](https://github.com/JayhawkZombie/EECS581Project/wiki/Terrain)
 * [Map](https://github.com/JayhawkZombie/EECS581Project/wiki/Map)
 
+***
+Game Assets
+* [Characters](https://github.com/JayhawkZombie/EECS581Project/wiki/CharacterAssets)
+* [Items](https://github.com/JayhawkZombie/EECS581Project/wiki/ItemAssets)
+* [Monsters](https://github.com/JayhawkZombie/EECS581Project/wiki/MonsterAssets)
