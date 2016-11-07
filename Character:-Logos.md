@@ -1,0 +1,2 @@
+##Abstract
+Logos is a 'madman' living in a cage. He is unique in that he is the only character in the game that knows that he is in a game- because he's told other people about his theories, he's been labeled as insane. The thing is, he's right -They are in a two dimensional screen, controlled by higher dimensional beings, who treat them as playthings. The character can go through an exchange with the madman, and if he says "your insane" Logos will reply by saying "No, everyone else is" And then refuse to talk to the player again
