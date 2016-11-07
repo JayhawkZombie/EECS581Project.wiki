@@ -1,5 +1,7 @@
 Welcome to the EECS581Project wiki!  
 
+![SFEngine](https://github.com/JayhawkZombie/EECS581Project/blob/master/SFEngine/Samples/Logos/SFEngineLogo_Dark_Flame_Analogized.png)
+
 Right now our focus is keeping the programming team all on the same page, but we hope in the future to have a wiki dedicated to our fans so they don't have to make their own!   
 ---  
 **SFEngine does multi-threaded resource pooling Currently, SFML does not have a released version that supports asynchronously loading assets.  SFML's pending 2.4.1 release should contain the feature that allows this.  Until this, SFEngine will use SMFL built straight off their most recent stable repo state.  Compiled files for this are available [here](https://www.dropbox.com/s/4kw506ug4wqbke8/SFML_FILES.zip?dl=0)**  
