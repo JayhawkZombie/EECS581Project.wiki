@@ -65,7 +65,7 @@ Right now our focus is keeping the programming team all on the same page, but we
 * [Map](https://github.com/JayhawkZombie/EECS581Project/wiki/Map)
 
 ***
-Game Assets
+#Game Assets
 * [Characters](https://github.com/JayhawkZombie/EECS581Project/wiki/CharacterAssets)
 * [Items](https://github.com/JayhawkZombie/EECS581Project/wiki/ItemAssets)
 * [Monsters](https://github.com/JayhawkZombie/EECS581Project/wiki/MonsterAssets)
