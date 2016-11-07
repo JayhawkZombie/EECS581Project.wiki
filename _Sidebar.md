@@ -18,7 +18,7 @@ Engine
   - [ClickButton](https://github.com/JayhawkZombie/EECS581Project/wiki/ClickButton)
 
 
-Game
+Game Mechanics
 * Fight Classes
   * [Battle](https://github.com/JayhawkZombie/EECS581Project/wiki/Battle)
   * [FightActor](https://github.com/JayhawkZombie/EECS581Project/wiki/FightActor)
@@ -42,3 +42,8 @@ Game
 * Travel Classes
   * [Map](https://github.com/JayhawkZombie/EECS581Project/wiki/Map)
   * [Terrain](https://github.com/JayhawkZombie/EECS581Project/wiki/Terrain)
+
+Game Assets
+* [Characters](https://github.com/JayhawkZombie/EECS581Project/wiki/CharacterAssets)
+* [Items](https://github.com/JayhawkZombie/EECS581Project/wiki/ItemAssets)
+* [Monsters](https://github.com/JayhawkZombie/EECS581Project/wiki/MonsterAssets)
