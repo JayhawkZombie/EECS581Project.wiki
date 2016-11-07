@@ -47,3 +47,4 @@ Game Assets
 * [Characters](https://github.com/JayhawkZombie/EECS581Project/wiki/CharacterAssets)
 * [Items](https://github.com/JayhawkZombie/EECS581Project/wiki/ItemAssets)
 * [Monsters](https://github.com/JayhawkZombie/EECS581Project/wiki/MonsterAssets)
+* [Locations](https://github.com/JayhawkZombie/EECS581Project/wiki/LocationAssets)
