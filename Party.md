@@ -27,9 +27,9 @@ This displays the status of the four characters
 
 ## Equip{item}
 * Tries to equip an item on an actor if they are the right type
-* Dont let a monster equip an item - no broadswords for pikachu
+* Don't let a monster equip an item - no broadswords for pikachu
 
-# Cooresponding Java version
+# Corresponding Java version
 -none, all java work assumed one main character
 
 # Future Plans
