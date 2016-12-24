@@ -4,7 +4,8 @@ Welcome to the EECS581Project wiki!
 
 Right now our focus is keeping the programming team all on the same page, but we hope in the future to have a wiki dedicated to our fans so they don't have to make their own!   
 ---  
-**SFEngine does multi-threaded resource pooling Currently, SFML does not have a released version that supports asynchronously loading assets.  SFML's pending 2.4.1 release should contain the feature that allows this.  Until this, SFEngine will use SMFL built straight off their most recent stable repo state.  Compiled files for this are available [here](https://www.dropbox.com/s/4kw506ug4wqbke8/SFML_FILES.zip?dl=0)**  
+**SFEngine does multi-threaded resource pooling** ~~Currently, SFML does not have a released version that supports asynchronously loading assets.  SFML's pending 2.4.1 release should contain the feature that allows this.  Until this, SFEngine will use SMFL built straight off their most recent stable repo state.  Compiled files for this are available here~~  
+As of SFML version 2.4.1, the internal OpenGL contexts for textures is no longer used in SFML (added in [this commit](https://github.com/SFML/SFML/commit/39208efb55dc7d94bb3fc7b393d34115a88924bb)).  As such, no custom build off the master branch of SFML's code is necessary.  The most recent version (2.4.1 as of this writing) is sufficient, and will contain bug fixes not present in the previously used code.  A pre-built version of SFML 2.4.1 for Visual Studio 2015 is available [here](https://www.dropbox.com/s/6gwgmbxgt21wxgd/WINDOWS_2_4_1.zip?dl=0).  
  
 # Engine  
 [Requirements](https://github.com/JayhawkZombie/EECS581Project/wiki/Engine-Requirements)   
