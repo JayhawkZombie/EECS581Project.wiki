@@ -1,5 +1,7 @@
 Welcome to the EECS581Project wiki!  
 
+#**Urgent Notice** New notice [here](https://github.com/JayhawkZombie/EECS581Project/wiki/Urgent-Notices).  Please take note.  Notice of impending code deprecation.
+
 ![SFEngine](https://github.com/JayhawkZombie/EECS581Project/blob/master/SFEngine/Samples/Logos/SFEngineLogo_Dark_Flame_Analogized.png)
 
 Right now our focus is keeping the programming team all on the same page, but we hope in the future to have a wiki dedicated to our fans so they don't have to make their own!   
