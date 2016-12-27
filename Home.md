@@ -1,6 +1,6 @@
 Welcome to the EECS581Project wiki!  
 
-#**Urgent Notice** New notice [here](https://github.com/JayhawkZombie/EECS581Project/wiki/Urgent-Notices).  Please take note.  Notice of impending code deprecation.
+#**Urgent Notice** [here](https://github.com/JayhawkZombie/EECS581Project/wiki/Urgent-Notices).  Please take note.  Notice of impending code deprecation.
 
 ![SFEngine](https://github.com/JayhawkZombie/EECS581Project/blob/master/SFEngine/Samples/Logos/SFEngineLogo_Dark_Flame_Analogized.png)
 
