@@ -54,7 +54,7 @@ As of SFML version 2.4.1, the internal OpenGL contexts for textures is no longer
   * [Companion](https://github.com/JayhawkZombie/EECS581Project/wiki/Companion)
   * [HumanEnemy](https://github.com/JayhawkZombie/EECS581Project/wiki/HumanEnemy)
 * [Party](https://github.com/JayhawkZombie/EECS581Project/wiki/Party): Contains 4 FightActors
-
+* [Conversation](https://github.com/JayhawkZombie/EECS581Project/wiki/Conversation)
 ##Item Classes
 * [Item](https://github.com/JayhawkZombie/EECS581Project/wiki/Item)
   * [Weapon](https://github.com/JayhawkZombie/EECS581Project/wiki/Weapon)
