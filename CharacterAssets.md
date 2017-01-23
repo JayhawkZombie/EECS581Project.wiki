@@ -1,0 +1,12 @@
+##Character Assets
+
+###Abstract
+This page lists the characters that will be involved in the game
+
+* (Brahm)[https://github.com/JayhawkZombie/EECS581Project/wiki/Character:-Brahm]
+* (John)[https://github.com/JayhawkZombie/EECS581Project/wiki/Character:-John]
+* (Logos)[https://github.com/JayhawkZombie/EECS581Project/wiki/Character:-Logos]
+* (Mad Prophet)[https://github.com/JayhawkZombie/EECS581Project/wiki/Character:-Mad-Prophet]
+* (Michael)[https://github.com/JayhawkZombie/EECS581Project/wiki/Character:-Michael]
+* (Thanatos)[https://github.com/JayhawkZombie/EECS581Project/wiki/Character:-Thanatos]
+* (Tithonus)[https://github.com/JayhawkZombie/EECS581Project/wiki/Character:-Tithonus]
