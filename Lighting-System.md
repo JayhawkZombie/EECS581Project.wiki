@@ -1,0 +1,2 @@
+The Engine uses a lighting system based on a sweeping raycast. The engine-independent code is [here](https://github.com/JayhawkZombie/RayCasting).  
+It is CPU-bound currently, so do everything possible to reduce the number of object that are being tested.
