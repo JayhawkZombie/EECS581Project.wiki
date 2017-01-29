@@ -56,6 +56,7 @@ When choosing a new type, the Monsters P/M ratio will be taken into account, if 
 fifty percent of the leveling for health and magic will be based on the monster types' position in the tree
 
 |Multipliers|    |     |    |
+| --------- |----|-----|----|
 |   Stage   |   2|    3|   4|
 |HP Magic   |  .8|   .7|  .6|
 |HP Balanced|   1|  1.1| 1.2|
