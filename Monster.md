@@ -43,14 +43,41 @@ All other things being equal, even with a tempo disadvantage, an elementally-dom
 ###Leveling Principle 1: Monsters Level Faster
 Monsters level 25% faster than humans to balance level cap
 
-###Leveling Principle 2: Monsters will have a level cap of generation*10
+###Leveling Principle 2: Monsters have level cap
+Monsters will have a level cap of generation*10
 
-###Leveling Principle 3: Monsters will evolve into new Types at levels 5 (to adolescent), 15(to adult) and 25(to elder)
+###Leveling Principle 3a: Type Changing
+Monsters will evolve into new Types at levels 5 (to adolescent), 15(to adult) and 25(to elder)
 
-###Leveling Principle 4: When choosing a new type, the Monsters P/M ratio will be taken into account, if possible
+###Leveling Principle 3b: P/M ratio
+When choosing a new type, the Monsters P/M ratio will be taken into account, if possible
 
-###Leveling Principle 5: 
-fifty percent of the leveling for health and magic will be based on P/M ratio, Physical favo
+###Leveling Principle 5: Health and Magic Leveling
+* fifty percent of the leveling for health and magic will be based on the monster types' position in the tree
+
+|Multipliers|    |     |    |
+|   Stage   |   2|    3|   4|
+|HP Magic   |  .8|   .7|  .6|
+|HP Balanced|   1|  1.1| 1.2|
+|HP Physical| 1.2|  1.4| 1.6|
+|MP Magic   | 1.2|  1.4| 1.8|
+|MP Balanced|   1|    1|   1|
+|MP Physical|  .4|   .5|  .6|
+
+* fifty percent of the leveling for health and magic will be based on P/M ratio
+  * Ratio is calculated by (numMagicalAttacks)/(numMagicalAttacks+numPhysicalAttacks) so a monster with a ratio of 1 does all magical attacks and a monster with a ratio of 0 does all physical attacks
+|Multipliers|    |     |     |     |
+|Stage      |   1|    2|    3|    4|
+|HP r<.1    | 1.3|  1.5|  1.6|  1.8|
+|HP .1<=r<.4| 1.2|  1.3|  1.4|  1.5|
+|HP .4<=r<.6|   1| 1.05|  1.1| 1.15|
+|HP .6<=r<.9|  .7|  .75|   .8|  .85|
+|HP r>=.9   |  .6|  .65|   .7|  .75|
+|MP r<.1    |  .4|   .4|   .4|   .4|
+|MP .1<=r<.4|  .5|   .6|   .7|   .8|
+|MP .4<=r<.6|   1|    1| 1.05|  1.1|
+|MP .6<=r<.9| 1.2| 1.35|  1.5| 1.65|
+|MP r>=.9   | 1.3|  1.5|  1.7|  1.9|
 
 ##JavaVersion
 The old [Java Version](https://github.com/austinBailey5624/MonsterMaster/blob/master/MonsterMaster/src/ver0/Monster.java) Didn't do much and had a lot of extra stuff that wasn't used, but feel free to look at it if you are lost!
