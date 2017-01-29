@@ -70,6 +70,7 @@ Ratio is calculated by (numMagicalAttacks)/(numMagicalAttacks+numPhysicalAttacks
 
 
 |Multipliers|    |     |     |     |
+|-----------|----|-----|-----|-----|
 |Stage      |   1|    2|    3|    4|
 |HP r<.1    | 1.3|  1.5|  1.6|  1.8|
 |HP .1<=r<.4| 1.2|  1.3|  1.4|  1.5|
