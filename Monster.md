@@ -83,5 +83,26 @@ Ratio is calculated by (numMagicalAttacks)/(numMagicalAttacks+numPhysicalAttacks
 |MP .6<=r<.9| 1.2| 1.35|  1.5| 1.65|
 |MP r>=.9   | 1.3|  1.5|  1.7|  1.9|
 
+###Elemental Damage Principle 0:
+Should a source trigger multiple elemental principles, the effects stack
+
+###Elemental Damage Principle 1:
+Monsters receive +20% damage from sources dominating their primary element
+
+###Elemental Damage Principle 2:
+Monsters receive +10% damage from sources dominating their secondary element
+
+###Elemental Damage Principle 3:
+Monsters receive -20% damage from their primary element
+
+###Elemental Damage Principle 4:
+Monsters receive -10% damage from their secondary element
+
+###Elemental Damage Principle 5:
+Monsters receive -10% damage from the element dominated by their primary element
+
+###Elemental Damage Principle 6:
+Monsters receive -5% damage from the element dominated by their secondary element
+
 ##JavaVersion
 The old [Java Version](https://github.com/austinBailey5624/MonsterMaster/blob/master/MonsterMaster/src/ver0/Monster.java) Didn't do much and had a lot of extra stuff that wasn't used, but feel free to look at it if you are lost!
