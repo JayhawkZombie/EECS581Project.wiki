@@ -1,3 +1,10 @@
+###Intro Sequence
+As seven stars fall a new age has begun, 
+A child of dirt is branded by fate,
+To break the chains of the fallen,
+Or to bend all the world to his will.
+
+
 ##Demo
 
 You wake up and it's the one year anniversary of your mother's death, your brother wakes you and tells you to see your father, who has some tasks for you
