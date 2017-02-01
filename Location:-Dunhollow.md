@@ -1,0 +1,2 @@
+##Abstract
+Dunhollow is a small hamlet on the way to newaven from Oaktree. It is mostly unremarkable, and boasts a small pub in addition to a village witch, the first that the main character comes in contact with. Its mood is dark and dreary.
