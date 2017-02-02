@@ -31,6 +31,9 @@ I personally hate tiering systems because it drains the creativity out of the pr
 |Tomes|0|1|1|0|.95|
 |Wands|.1|.95|1|3|1.07|
 |Orbs|.1|1.05|1|6|1.27|
+|Staves|.25|1.2|2|8|1.34|
+|LongBow|1|.1|2|2|1.13|
+|CrossBow|1.2|.05|2|5|1.23|
 
 ###Base Damages By Tier
 
