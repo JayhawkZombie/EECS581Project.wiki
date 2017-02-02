@@ -38,3 +38,9 @@ Three small houses.
 
 ## Distinguishing Characteristics
 
+The most distinguishing characteristic of Oaktree is the large Oak Tree that is in the town center for which the town is named.
+
+## Notes
+
+* This town is loosely based on Chorrol from Oblivion
+
