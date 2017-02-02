@@ -35,6 +35,7 @@ I personally hate tiering systems because it drains the creativity out of the pr
 ###Base Damages By Tier
 
 |Tier|BaseDamage|BaseValue|
+|----|----------|---------|
 |1|5|30|
 |2|10|80|
 |3|20|200|
