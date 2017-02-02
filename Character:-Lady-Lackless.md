@@ -5,11 +5,18 @@ Lady Lackless is the duchess of Newaven, and is called so because she is so rich
 A child's poem reveals the objects of Lackless's desire
 
 Seven things has lady Lackless,
+
 Lost to her by foolish largesse,
+
 One's a word once spoken, kind,
+
 now a rope, and ties that bind.
+
 She had a ring of mist and wind,
+
 A key that makes any lock bend.
+
 She lost a blade that pays her mind,
+
 One edge is cruel, the other kind.
 
