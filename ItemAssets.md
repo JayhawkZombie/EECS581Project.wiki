@@ -45,23 +45,28 @@ I personally hate tiering systems because it drains the creativity out of the pr
 |4|35|500|
 |5|45|5000|
 
-Weapons can be equipped by the character in his hand slots, the types of weapons include
-
-* Physical One Handed
-  * Daggers
-  * LongSword
-* Physical Two Handed
-  * GreatSwords
-  * GreatAxes
-* Physical Off Hand
-  * Sheilds
-
-* Magical One Handed
-  * Tomes
-  * Wands
-  * Orbs
-
-* Magical Two Handed
-  * Staves
-
 ##Armor
+
+
+|AreaProtected|DefenseContributed|
+|-------------|------------------|
+|Chest|40%|
+|Legs/Feet|25%|
+|Head|20%|
+|Arms/Hands|15%|
+
+###GuideLines
+|ArmorType|AreaProtected|%defContributed|PhysicalDefenseMultiplier|MagicalDefenseMultiplier|BaseLevelOffset|BaseValueMultiplier|
+|---------|-------------|---------------|-------------------------|------------------------|---------------|-------------------|
+|Plate    |Chest|40|1.2|   0|6|1.5|
+|ChainMail|Chest|40| .6|  .6|4|1.2|
+|Robes    |Chest|40| .3| 1.2|4|1.15|
+|Greaves  |Legs |25|.95|.15 |3|.98|
+|Boots    |Legs |25|.55| .55|2|.95|
+|Shoes    |Legs |25|.2 | 1  |1|.88| 
+|Helmet   |Head |20|1  |0   |3|1.17|
+|Hood     |Head |20|.5 | .5 |3|1.07|
+|Hat      |Head |20|.1 |  .9|3|1.05|
+|Gauntlets|Hands|15|1  |0   |4|.6  |
+|Bracers  |Hands|15|.5 |.5  |3|.55|
+|Gloves   |Hands|15|0  | 1  |2|.52|
