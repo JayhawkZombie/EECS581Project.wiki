@@ -39,11 +39,11 @@ I personally hate tiering systems because it drains the creativity out of the pr
 
 |Tier|BaseDamage|BaseValue|
 |----|----------|---------|
-|1|5|30|
-|2|10|80|
-|3|20|200|
-|4|35|500|
-|5|45|5000|
+|1|8|30|
+|2|16|80|
+|3|34|200|
+|4|55|500|
+|5|75|5000|
 
 ##Armor
 
@@ -70,3 +70,13 @@ I personally hate tiering systems because it drains the creativity out of the pr
 |Gauntlets|Hands|15|1  |0   |4|.6  |
 |Bracers  |Hands|15|.5 |.5  |3|.55|
 |Gloves   |Hands|15|0  | 1  |2|.52|
+
+##Base Damage Reduction by Tier
+
+|Tier|DamageReduction|
+|----|---------------|
+|1|3|
+|2|6|
+|3|14|
+|4|20|
+|5|30|
