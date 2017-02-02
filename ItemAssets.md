@@ -56,7 +56,7 @@ I personally hate tiering systems because it drains the creativity out of the pr
 |Arms/Hands|15%|
 
 ###GuideLines
-|ArmorType|AreaProtected|%defContributed|PMultiplier|MMultiplier|LevelOffset|ValueMultiplier|
+|ArmorType|Equip|%def|PMultiplier|MMultiplier|LevelOffset|ValueMultiplier|
 |---------|-------------|---------------|-------------------------|------------------------|---------------|-------------------|
 |Plate    |Chest|40|1.2|   0|6|1.5|
 |ChainMail|Chest|40| .6|  .6|4|1.2|
