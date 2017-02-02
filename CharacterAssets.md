@@ -10,6 +10,7 @@ This page lists the characters that will be involved in the game
 * [Mad Prophet](https://github.com/JayhawkZombie/EECS581Project/wiki/Character:-Mad-Prophet)
 * [Michael](https://github.com/JayhawkZombie/EECS581Project/wiki/Character:-Michael)
 * [Razoer](https://github.com/JayhawkZombie/EECS581Project/wiki/Character:-Razoer)
+* [Suzie](https://github.com/JayhawkZombie/EECS581Project/wiki/Character:-Suzie)
 * [Syno](https://github.com/JayhawkZombie/EECS581Project/wiki/Character:-Syno)
 * [Thanatos](https://github.com/JayhawkZombie/EECS581Project/wiki/Character:-Thanatos)
 * [Tithonus](https://github.com/JayhawkZombie/EECS581Project/wiki/Character:-Tithonus)
