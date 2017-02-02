@@ -4,7 +4,7 @@
 
 I personally hate tiering systems because it drains the creativity out of the process of level creation, but a tier-based implementation is becoming necessary
 
-|Tier Names|
+###Tier Names
 
 |Level| Metal | Wood | Leather | Cloth |
 |-----|-------|------|---------|-------|
