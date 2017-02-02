@@ -8,7 +8,7 @@ I personally hate tiering systems because it drains the creativity out of the pr
 
 |Level| Metal | Wood | Leather | Cloth | Glass | Tome|
 |-----|-------|------|---------|-------|-------|-----|
-|n<5|Rusted/training|ScrapWood/Training|fur|dirty|Decaying|
+|n<5|Rusted/training|ScrapWood/Training| fur |dirty|Cracked|Decaying|
 |5<=n<10|Bronze|Pine|Rawhide|flax|opaque|dusty|
 |10<=n<20|Iron| Oak|BuckSkin|wool|cloudy|Magic|
 |20<=n<30|Steel| elm | tanned |Cotton|Translucent|Sage|
