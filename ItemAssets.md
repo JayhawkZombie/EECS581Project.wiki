@@ -17,6 +17,22 @@ I personally hate tiering systems because it drains the creativity out of the pr
 
 ##Weapons
 
+###GuideLines
+| Weapon Type| Physical Damage Multiplier | Magic Damage Multiplier | How Many Hands |
+|------------|----------------------------|-------------------------|----------------|
+|Dagger|.7|0|1|
+|ShortSword|.85|0|1|
+|Hatchet|1|0|1|
+|LongSword|1.05|0|1|
+|Maul|1.1|0|2|
+|BattleAxe|1.15|0|2|
+|Claymore|1.2|0|2|
+|Halberd|1.25|0|2|
+|Tomes|0|1|1|
+|Wands|.1|.85|1|
+|Orbs|.05|.9|1|
+
+
 Weapons can be equipped by the character in his hand slots, the types of weapons include
 
 * Physical One Handed
