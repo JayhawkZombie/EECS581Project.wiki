@@ -27,7 +27,6 @@ I personally hate tiering systems because it drains the creativity out of the pr
 |Maul|1.1|0|2|2|1|
 |BattleAxe|1.15|0|2|4|1.15|
 |Claymore|1.2|0|2|6|1.25|
-|Halberd|1.25|0|2|6|1.4|
 |Tomes|0|1|1|0|.95|
 |Wands|.1|.95|1|3|1.07|
 |Orbs|.1|1.05|1|6|1.27|
