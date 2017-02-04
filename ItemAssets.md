@@ -43,6 +43,7 @@ I personally hate tiering systems because it drains the creativity out of the pr
 |3|34|200|
 |4|55|500|
 |5|75|5000|
+|6|105|40000|
 
 ##Armor
 
@@ -79,3 +80,4 @@ I personally hate tiering systems because it drains the creativity out of the pr
 |3|14|
 |4|20|
 |5|30|
+|6|50|
