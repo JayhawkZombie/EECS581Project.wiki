@@ -16,3 +16,12 @@ This page lists the characters that will be involved in the game
 * [Syno](https://github.com/JayhawkZombie/EECS581Project/wiki/Character:-Syno)
 * [Thanatos](https://github.com/JayhawkZombie/EECS581Project/wiki/Character:-Thanatos)
 * [Tithonus](https://github.com/JayhawkZombie/EECS581Project/wiki/Character:-Tithonus)
+
+###Gods
+These pages list the gods used in the game and their attributes etc
+
+* [Acheron]
+* [Aeos]
+* [Dis]
+* [Malacathe]
+* [Thanatos]
