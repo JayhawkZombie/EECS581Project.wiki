@@ -23,5 +23,5 @@ These pages list the gods used in the game and their attributes etc
 * [Acheron]
 * [Aeos]
 * [Dis]
-* [Malacathe]
+* [Malacathe](https://github.com/JayhawkZombie/EECS581Project/wiki/God:-Malacathe)
 * [Thanatos]
