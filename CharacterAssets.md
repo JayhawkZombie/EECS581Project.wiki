@@ -5,6 +5,7 @@ This page lists the characters that will be involved in the game
 
 * [Axton]
 * [Brahm](https://github.com/JayhawkZombie/EECS581Project/wiki/Character:-Brahm)
+* [Faust]
 * [John](https://github.com/JayhawkZombie/EECS581Project/wiki/Character:-John)
 * [Lady LackLess](https://github.com/JayhawkZombie/EECS581Project/wiki/Character:-Lady-Lackless)
 * [Logos](https://github.com/JayhawkZombie/EECS581Project/wiki/Character:-Logos)
@@ -14,15 +15,17 @@ This page lists the characters that will be involved in the game
 * [Razoer](https://github.com/JayhawkZombie/EECS581Project/wiki/Character:-Razoer)
 * [Suzie](https://github.com/JayhawkZombie/EECS581Project/wiki/Character:-Suzie)
 * [Syno](https://github.com/JayhawkZombie/EECS581Project/wiki/Character:-Syno)
-* [Thanatos](https://github.com/JayhawkZombie/EECS581Project/wiki/Character:-Thanatos)
 * [Tithonus](https://github.com/JayhawkZombie/EECS581Project/wiki/Character:-Tithonus)
+* [Tom Walker]
 
 ###Gods
 These pages list the gods used in the game and their attributes etc
 
 * [Acheron]
 * [Aeos]
+* [Ars]
 * [Dis]
 * [Illian](https://github.com/JayhawkZombie/EECS581Project/wiki/God:-Illian)
 * [Malacathe](https://github.com/JayhawkZombie/EECS581Project/wiki/God:-Malacathe)
-* [Thanatos]
+* [Plutamon]
+* [Thanatos](https://github.com/JayhawkZombie/EECS581Project/wiki/Character:-Thanatos)
