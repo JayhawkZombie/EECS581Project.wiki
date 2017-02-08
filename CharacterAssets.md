@@ -24,8 +24,8 @@ These pages list the gods used in the game and their attributes etc
 * [Acheron]
 * [Aeos]
 * [Ars]
-* [Dis]
+* [Dis](https://github.com/JayhawkZombie/EECS581Project/wiki/God:-Dis)
 * [Illian](https://github.com/JayhawkZombie/EECS581Project/wiki/God:-Illian)
 * [Malacathe](https://github.com/JayhawkZombie/EECS581Project/wiki/God:-Malacathe)
-* [Plutamon]
-* [Thanatos](https://github.com/JayhawkZombie/EECS581Project/wiki/Character:-Thanatos)
+* [Plutamon](https://github.com/JayhawkZombie/EECS581Project/wiki/God:-Plutamon)
+* [Thanatos](https://github.com/JayhawkZombie/EECS581Project/wiki/God:-Thanatos)
