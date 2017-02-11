@@ -16,8 +16,9 @@ Compiled files for this for Windows, using Visual Studio 2015, are available [he
 
 - Download the pre-compiled resources [here](https://www.dropbox.com/s/6gwgmbxgt21wxgd/WINDOWS_2_4_1.zip?dl=0)  
 - Extract the folder "WINDOWS_2_4_1" to the following directory: C:\SFML_FILES\"  
-  * The following directory should exist C:\SFML_FILES\WINDOWS_2_4_1\..."  
-  * Inside the WINDOWS_2_4_1 folder should be various folders, "include", "lib", etc. There should not be an extra WINDOWS_2_4_1 folder
+  * The following directory should exist C:\SFML_FILES\WINDOWS_241\..."  
+  * Inside the WINDOWS_241 folder should be various folders, "include", "lib", etc. There should not be an extra WINDOWS_241 folder  
+  *  Inside the Windows_241 folder, extract the following [link](https://www.dropbox.com/s/8rb7532ce7hq5ql/TGUI.zip?dl=0) so that the following directory exists: C:\SFML_FILES\Windows_241\TGUI\  
  
 - Download the engine source code anywhere you'd like.  If you clone from the engine repo, you should not need to do anything else.  Try to compile the source code and run the engine.   
 -  If you run into issues, ensure the following are set up:  
