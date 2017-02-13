@@ -22,6 +22,13 @@ The monster class handles all methods corresponding to the monster itself - rega
 * constructors
 * Taking care of virtual methods from inheriting classes
 
+###BaseDamage
+*Its inherited from the battle actor class
+*Total damage needs to be split three ways
+  * 30% elemental
+  * 40% Physical/Magical Ratio Based
+  * 30% Tree Placement Based
+
 ##Design principles
 Design principles are there to guide the development of the class
 
