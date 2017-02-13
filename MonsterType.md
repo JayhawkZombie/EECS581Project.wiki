@@ -50,6 +50,15 @@ None
 * PopluateFromFile()
   * reads all of the information about the monsters from file
 
+###Stage Base Damage Lookup
+|Stage|BaseDamage|
+|-----|----------|
+|1|8|
+|2|25|
+|3|45|
+|4|65|
++3 per level > 25
+
 ##JavaVersion
 The [Java Version](https://github.com/austinBailey5624/MonsterMaster/blob/master/MonsterMaster/src/ver0/MonsterType.java) Did a lot of stuff that was unnecessary, so we're scaling back from there
 
