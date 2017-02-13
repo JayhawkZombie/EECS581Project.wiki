@@ -104,5 +104,16 @@ Monsters receive -10% damage from the element dominated by their primary element
 ###Elemental Damage Principle 6:
 Monsters receive -5% damage from the element dominated by their secondary element
 
+###Elemental Damage Multiplier Table
+From the above principles, we construct a table
+
+|Secondary|Primary| | | | |
+|---------|-------|---|---|---|---|
+|Secondary|ElementMatches|ElementDominates|ElementIsDominated|NoRelationship|
+|ElementMatches| .7| .8|1.1|.9|
+|ElementDominates|.75|.85|1.15|.95|
+|ElementIsDominated|.9|1|1.3|1.1|
+|None|.8|.9|1.2|0|
+
 ##JavaVersion
 The old [Java Version](https://github.com/austinBailey5624/MonsterMaster/blob/master/MonsterMaster/src/ver0/Monster.java) Didn't do much and had a lot of extra stuff that wasn't used, but feel free to look at it if you are lost!
