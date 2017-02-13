@@ -107,8 +107,8 @@ Monsters receive -5% damage from the element dominated by their secondary elemen
 ###Elemental Damage Multiplier Table
 From the above principles, we construct a table
 
-|Secondary|Primary| | | | |
-|---------|-------|---|---|---|---|
+|Secondary|Primary| | | |
+|---------|-------|---|---|---|
 |Secondary|ElementMatches|ElementDominates|ElementIsDominated|NoRelationship|
 |ElementMatches| .7| .8|1.1|.9|
 |ElementDominates|.75|.85|1.15|.95|
