@@ -10,3 +10,7 @@ The choices for the main character to study from are:
   * As a easter egg to Eragon, The main character can ask about dragon riders- Brahm will say such a thing is preposterous- dragons are prideful angry beasts and would never brook carrying a human on their backs
 * I don't care, I want to go play
   * If the player acts like they dont care, they will be allowed to exit the conversation without learning anything about the world around them.
+
+
+* Elements
+  * The natural Elements occur in a dominating cycle, water dominates fire which dominates air which dominates earth, which in turn dominates water. The Moral Elements however, are unnatural- they represent the order that we impose upon the world and as such are diametrically opposed; light dominates darkness just as darkness dominates light
