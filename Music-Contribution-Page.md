@@ -47,4 +47,24 @@ All of the stuff we need for the demo, we would like by 4/12 so our sound tech c
 |Arrow Twang|The sound effect used when a bow is fired|4|Demo(If Completed)|~1sec|No|N/A|
 |Shop Theme(s)|There are 4 shops (Inn, Weapons, Armor, Items) and we could just play Oaktree Theme over them, but if you have an idea for a generic Shop Theme or a specific theme for a Shop Type, by all means submit it!|4|Demo(If Completed)|~1sec|No|N/A|
 |Syno CharacterTheme| [Syno](https://github.com/JayhawkZombie/EECS581Project/wiki/Character:-Syno) is this crazy wizard in the forest that is trying to open the entrance to the cave- if he had a theme it would be magicalish like MysticTheme but different|4|Demo(If Completed)|~30sec|Yes|N/A|
-|[Pyro Skill](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgICRwLG5Cgw/view) Sound| This sound will be generically used for all of the Fire/Fire MonsterSkills.|5|Demo|~1sec|
+|[Pyro Skill](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgICRwLG5Cgw/view) Sound| This sound will be generically used for all of the Fire/Fire MonsterSkills.|5|Demo|~1sec|No|N/A|
+|[Lava Skill](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgICR5LuKCAw/view) Sound| This sound will be generically used for all of the Fire/Water MonsterSkills.|6|Demo|~1sec|No|N/A|
+|[Dino Skill](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgICRlMCHCAw/view) Sound| This  sound will be generically used for all of the Fire/Earth MonsterSkills.|5|Demo|~1sec|No|N/A|
+|[Phoenix Skill](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgICRlNSWCAw/view) Sound| This sound will be generically used for all of the Fire/Air MonsterSkills.|5|Demo|~1sec|No|N/A|
+|[Justice Skill](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgICR5LvqCgw/view) Sound|This sound will be generically used for all of the Fire/Light MonsterSkills. |6|Demo|~1sec|No|N/A|
+|[Vengence Skill](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgIDhvvuuCAw/view) Sound| This sound will be generically used for all of the Fire/Darkness MonsterSkills.|6|Demo|~1sec|No|N/A|
+|[Steam Skill](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgICRqs7UCww/view) Sound| This sound will be generically used for all of the Water/Fire MonsterSkills.|6|Demo|~1sec|No|N/A|
+|[Aqua Skill](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgIDRkPeUCAw/view) Sound| make it sound like a bubble popping|5|Demo|~1sec|No|N/A|
+|[Amphibious Skill](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgIDRsq_FCQw/view) Sound| Maybe a splash or a mud swat?|6|Demo|~1sec|No|N/A|
+|[Weather Skill](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgIDRkPeMCQw/view) Rain| Basic rain sound|5|Demo|~1sec|No|N/A|
+|[Ice Skill](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgICR9p3qCgw/view) SnowBall Crash| Maybe snow crunching or something?|5|Demo|~1sec|No|N/A|
+|[Deep Skill](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgICR9p3qCgw/view) The Bends| This is all about sinking in water rapidly|6|Demo|~1sec|No|N/A|
+|[Fairy Skill](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgICxx-egCAw/view) fairy dust| Feel free to do whatever comes to your mind when considering the animation|6|Demo|~1sec|No|N/A|
+|[Swamp Skill](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgIDx2LqVCQw/view) mudSlap|
+Do whatever you want as long as it matches the animation|6|Demo|~1sec|No|N/A|
+|[Tera Skill1](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgIDxyv3-Cgw/view) Babadger slash|This is specific to the physical creatures in the earth subgenre, maybe a slash and a slam or something?|6|Demo|~1sec|No|N/A|
+|[Tera Skill2](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgIDx7LuUCAw/view) Sound|Its just a basic leaf Slash - maybe sharpen a knife?|5|Demo|~1sec|No|N/A|
+|[Tera Skill3](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgIDx7Lu0CQw/view) Sound| Think sun and photosynthesis|6|Demo|~1sec|No|N/A|
+|[Pegasus Skill](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgIDxyv2hCww/view)| |6|Demo|~1sec|No|N/A|
+|[Compassion Skill](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgICx3tiSCgw/view)|Think Halo 3 main menu|6|Demo|~1sec|No|N/A|
+|[Rotten Skill](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgIDx7LuMCww/view)| |6|Demo|~1sec|No|N/A|
