@@ -60,8 +60,7 @@ All of the stuff we need for the demo, we would like by 4/12 so our sound tech c
 |[Ice Skill](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgICR9p3qCgw/view) SnowBall Crash| Maybe snow crunching or something?|5|Demo|~1sec|No|N/A|
 |[Deep Skill](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgICR9p3qCgw/view) The Bends| This is all about sinking in water rapidly|6|Demo|~1sec|No|N/A|
 |[Fairy Skill](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgICxx-egCAw/view) fairy dust| Feel free to do whatever comes to your mind when considering the animation|6|Demo|~1sec|No|N/A|
-|[Swamp Skill](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgIDx2LqVCQw/view) mudSlap|
-Do whatever you want as long as it matches the animation|6|Demo|~1sec|No|N/A|
+|[Swamp Skill](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgIDx2LqVCQw/view) mudSlap|Do whatever you want as long as it matches the animation|6|Demo|~1sec|No|N/A|
 |[Tera Skill1](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgIDxyv3-Cgw/view) Babadger slash|This is specific to the physical creatures in the earth subgenre, maybe a slash and a slam or something?|6|Demo|~1sec|No|N/A|
 |[Tera Skill2](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgIDx7LuUCAw/view) Sound|Its just a basic leaf Slash - maybe sharpen a knife?|5|Demo|~1sec|No|N/A|
 |[Tera Skill3](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgIDx7Lu0CQw/view) Sound| Think sun and photosynthesis|6|Demo|~1sec|No|N/A|
