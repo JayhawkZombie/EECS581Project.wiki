@@ -23,6 +23,10 @@ Because we are using the SFML libraries, we can run the following formats:
 
 Others may not be compatible with the current state of the engine
 
+###DeadLines
+
+All of the stuff we need for the demo, we would like by 4/12 so our sound tech can have 2 weeks to implement them by our project deadline 4/26. If you can't make a deadline, please let us know by 4/5 or so so we can make other arrangements. Thank you for your support!
+
 ###Requests
 
 |Request|Description|Priority|Usage|Desired Length(min:sec)|Loops?|CompletedBy|
@@ -32,3 +36,15 @@ Others may not be compatible with the current state of the engine
 |OakTree Theme|Oaktree is the main setting for the game, its a rather small quiet forest town, feel free to experiment, but we'd prefer the tempo to be rather slow|1|Demo|not shorter than 1:30, not longer than 5|Yes|N/A|
 |Razoer Theme|Razoer is the main enemy of the demo, we already have an idea for the song we want: [RazoerTheme](https://soundcloud.com/spectretech/11-29-16-first-orchestral-1)|1|Demo|~1min|No|~ConnerWelch|
 |Church Theme|One of the tasks assigned to the main character is to secure a blessing from [Michael](https://github.com/JayhawkZombie/EECS581Project/wiki/Character:-Michael) at the [Church](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgIDjyt2uCQw/view)|2|Demo(probably)|not shorter than 30sec, not longer than 3min|Yes|N/A|
+|Mystic Theme| [Brahm](https://github.com/JayhawkZombie/EECS581Project/wiki/Character:-Brahm) is the town storyteller and mystic, we're looking for kind of a calm magic feel if possible|2|Demo(probably)|not shorter than 30sec, not longer than 3min|Yes|N/A|
+|Cemetary Theme| The player travels to the Cemetary as part of the plot, something slow and sad would be good|2|Demo(probably|not shorter than 30sec not longer than 3 min|Yes|N/A|
+|Battle Theme|Hopefully we can use Austin's "Dancing" Guitar riff, but if you have a better idea, by all means, add it! This track should be fast paced and exciting|2|Demo(probably)|Not shorter than 1:30, not longer than 5min|Yes|N/A|
+|Forest Theme|We would like to have a forest map Dungeoney thing in the demo, but its not as important as Oaktree. If you have any ideas, were looking for something slowish and magical(possibly)|3|Demo(Hopefully)|not shorter than 2:30, not longer than 5min|Yes|N/A|
+|Cave Theme|We would like there to be a cave in the demo, possibly somewhere in the forest. It shouldn't feel too scary, whatever *generic* cave means to you, go for it!|3|Demo(Hopefully)|not shorter than 1:30 not longer than 5min|Yes|N/A|
+|Sword Slash Sound Effect| A short sound that sounds like a [swordslash](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgICBr7elCgw/view) maybe sharpen a knife or something? |3|Demo(Hopefully)|~1 sec|No|N/A|
+|Hammer Smash Sound effect| A sound like a hammer blow|3|Demo(Hopefully)|~1sec|No|N/A|
+|Generic Magic Sound effect| Go where ever you want with this one|3|Demo(Hopefully)|~1sec|No|N/A|
+|Arrow Twang|The sound effect used when a bow is fired|4|Demo(If Completed)|~1sec|No|N/A|
+|Shop Theme(s)|There are 4 shops (Inn, Weapons, Armor, Items) and we could just play Oaktree Theme over them, but if you have an idea for a generic Shop Theme or a specific theme for a Shop Type, by all means submit it!|4|Demo(If Completed)|~1sec|No|N/A|
+|Syno CharacterTheme| [Syno](https://github.com/JayhawkZombie/EECS581Project/wiki/Character:-Syno) is this crazy wizard in the forest that is trying to open the entrance to the cave- if he had a theme it would be magicalish like MysticTheme but different|4|Demo(If Completed)|~30sec|Yes|N/A|
+|[Pyro Skill](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgICRwLG5Cgw/view) Sound| This sound will be generically used for all of the Fire/Fire MonsterSkills.|5|Demo|~1sec|
