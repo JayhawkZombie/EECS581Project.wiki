@@ -26,6 +26,9 @@ Others may not be compatible with the current state of the engine
 ###Requests
 
 |Request|Description|Priority|Usage|Desired Length(min:sec)|Loops?|CompletedBy|
-|-------|----------------------|--------|-----|-----------------------|------|-----------|
+|-------|-----------|--------|-----|-----------------------|------|-----------|
 |Main Menu Theme| A calm or dramatic theme to play during the display of the main menu. Main menu viewable at: [Main menu](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgICZ_YnsCQw/view)|1|Demo|not shorter than 1:30, not longer than 5|Yes|N/A|
+|Intro Sequence|An exciting intro sequence to play briefly while the prophecy is displayed to the player|1|Demo|15sec|No|N/A|
 |OakTree Theme|Oaktree is the main setting for the game, its a rather small quiet forest town, feel free to experiment, but we'd prefer the tempo to be rather slow|1|Demo|not shorter than 1:30, not longer than 5|Yes|N/A|
+|Razoer Theme|Razoer is the main enemy of the demo, we already have an idea for the song we want: [RazoerTheme](https://soundcloud.com/spectretech/11-29-16-first-orchestral-1)|1|Demo|~1min|No|~ConnerWelch|
+|Church Theme|One of the tasks assigned to the main character is to secure a blessing from [Michael](https://github.com/JayhawkZombie/EECS581Project/wiki/Character:-Michael) at the [Church](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgIDjyt2uCQw/view)|2|Demo(probably)|not shorter than 30sec, not longer than 3min|Yes|N/A|
