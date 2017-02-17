@@ -27,6 +27,10 @@ Others may not be compatible with the current state of the engine
 
 All of the stuff we need for the demo, we would like by 4/12 so our sound tech can have 2 weeks to implement them by our project deadline 4/26. If you can't make a deadline, please let us know by 4/5 or so so we can make other arrangements. Thank you for your support!
 
+###Notice: Game Designers don't know music
+
+Please keep in mind, that the game team has no idea about music- all of the directions/descriptions listed are purely suggestions, if you have a better idea, Go for it!
+
 ###Requests
 
 |Request|Description|Priority|Usage|Desired Length(min:sec)|Loops?|CompletedBy|
@@ -70,3 +74,24 @@ All of the stuff we need for the demo, we would like by 4/12 so our sound tech c
 |[Sands Skill](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgIDp7tyiCww/view)|  |6|Demo|~1sec|No|N/A|
 |[Seabreeze Skill](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgIDp0cOoCww/view)|  |6|Demo|~1sec|No|N/A|
 |[Bird Skill](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgICZqreCCQw/view)| |6|Demo|~1sec|No|N/A|
+|[Aero Skill](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgIDple34Cgw/view)| If the player is Air Elemental, this is the skill their first monster would use|5|Demo|~1sec|No|N/A|
+|[Cocka Skill](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgICZoOD6CQw/view)|The cockas are buffers|6|Demo|~1sec|No|N/A|
+|[NightWing Skill](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgICZ-JedCQw/view)| The NightWings are debuffers|6|Demo|~1sec|No|N/A|
+|[Solar Skill1](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgIC538GVCww/view)| This is the basic Solar skill|6|Demo|~1sec|No|N/A|
+|[Solar Skill2]() | This is less important than the other one - its only for physically upgraded Solar Monsters|7|Demo|~1sec|No|N/A|
+|[Lunar Skill1](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgIC538G1Cgw/view)| This is the basic Lunar Skill|6|Demo|~1sec|No|N/A|
+|[Lunar Skill2](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgICZoLS3CAw/view)| Lunar Skill for physical evolutions|7|Demo|~1sec|No|N/A|
+|[Guardian Skill](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgICZ6obmCgw/view)| Guardians are physical buffers|6|Demo|~1sec|No|N/A|
+|[Holy Skill](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgICZ3LP0Cgw/view)| Again, Think Halo 3 intro|6|Demo|~1sec|No|N/A|
+|[Light Skill](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgICZro_FCQw/view)| Halo Three intro|5|Demo|~1sec|No|N/A|
+|[Redemption Skill](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgIDp1eOOCQw/view)| |6|Demo|~1sec|No|N/A|
+|[Demonic Skill](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgIDph5PaCww/view)| |6|Demo|~1sec|No|N/A|
+|[Poison](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgIDphOWzCgw/view)| |6|Demo|~1sec|No|N/A|
+|[Undead](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgIDp05CeCQw/view)| |6|Demo|~1sec|No|N/A|
+|[Storm](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgIDp6bGtCww/view)| Could just duplicate weather if you wanted|6|Demo|~1sec|No|N/A|
+|[Betrayer](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgIDp6ebMCww/view)| Think scary and satanic|6|Demo|~1sec|No|N/A|
+|[Umbral](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgICZhpbnCww/view)| Think quiet and forboding|5|Demo|~1sec|No|N/A|
+
+###Additional Thanks
+
+Thank you guys so much for your help and contributions- without you the game may not have sound at all- or at least we would have to rely on all of that free stuff from freeGameArt.org. Thank you again!
