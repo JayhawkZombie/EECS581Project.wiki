@@ -68,3 +68,6 @@ Do whatever you want as long as it matches the animation|6|Demo|~1sec|No|N/A|
 |[Pegasus Skill](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgIDxyv2hCww/view)| |6|Demo|~1sec|No|N/A|
 |[Compassion Skill](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgICx3tiSCgw/view)|Think Halo 3 main menu|6|Demo|~1sec|No|N/A|
 |[Rotten Skill](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgIDx7LuMCww/view)| |6|Demo|~1sec|No|N/A|
+|[Sands Skill](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgIDp7tyiCww/view)|  |6|Demo|~1sec|No|N/A|
+|[Seabreeze Skill](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgIDp0cOoCww/view)|  |6|Demo|~1sec|No|N/A|
+|[Bird Skill](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgICZqreCCQw/view)| |6|Demo|~1sec|No|N/A|
