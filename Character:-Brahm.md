@@ -14,3 +14,6 @@ The choices for the main character to study from are:
 
 * Elements
   * The natural Elements occur in a dominating cycle, water dominates fire which dominates air which dominates earth, which in turn dominates water. The Moral Elements however, are unnatural- they represent the order that we impose upon the world and as such are diametrically opposed; light dominates darkness just as darkness dominates light
+
+###Character Sprite Inspiration
+Brahm's character sprite is loosely based on [Gonzor Shaman](http://figverse.wikia.com/wiki/Goznor_Shaman) from Mardek
