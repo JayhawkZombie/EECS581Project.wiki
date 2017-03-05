@@ -89,3 +89,69 @@ Do I speak truth or only lie?
 I tell you neither, instead both;
 
 The death of weak, The seed for growth.
+
+##Young Widower
+
+###Associated Poem
+
+Angry clouds clash 'cross the sky,
+
+The day that summer comes to die.
+
+The patient young man's bride's a corpse.
+
+Though he knows she's dead, he also does not.
+
+Her phantom whispers in his mind,
+
+Her sweet words are cruel, and also kind.
+
+He binds ghost shackles round his wrist,
+
+Remembering lips he once had kissed.
+
+And so he loves his zombie bride,
+
+As others wish he also died.
+
+Soon there is more life in bride than groom,
+
+His body is a living tomb.
+
+He smiles wide, a macabre fake
+
+Each day another living wake
+
+##Suffering hero
+
+###Associated Poem
+
+Love is written, on a ribbon, 
+
+Tied to the knife stabbed in his back.
+
+###Associated Poem 2
+
+Without a fraction of the love he's shown,
+
+He turns and faces hell alone.
+
+His fate is cruel, he comes to die-
+
+With fury, screams his final cry-
+
+He yells in rage "I hold the gate"
+
+He dies for love, an envied fate.
+
+##Drunken Fool
+
+###Quote
+
+There is a game that women play,
+
+Whose rules only they know.
+
+Their poor victims delight and dismay,
+
+Astonished by the show.
