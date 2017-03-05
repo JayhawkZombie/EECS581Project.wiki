@@ -2,7 +2,7 @@
 
 This page is for uncompleted character ideas/concepts
 
-##PatientLawfulEvil
+##Patient Lawful Evil Character
 
 ###Abstract
 
@@ -61,3 +61,31 @@ Once you do this, all things will follow.
 Fail, and you are as dust.
 
 Worthless and forgotten.
+
+##Insane Paradox
+
+###Abstract
+
+This character is longing for something- and he is mad. This may be combined into the mad prophet, not sure yet.
+
+###Quotes
+
+What do I seek? I seek her.
+
+Shes here and she's not,
+
+She's found and she's sought.
+
+A beautiful cat in a box;
+
+She is my perfect paradox.
+
+So I ask, who am I for you?
+
+An end, and a beginning too.
+
+Do I speak truth or only lie?
+
+I tell you neither, instead both;
+
+The death of weak, The seed for growth.
