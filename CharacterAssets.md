@@ -29,3 +29,8 @@ These pages list the gods used in the game and their attributes etc
 * [Malacathe](https://github.com/JayhawkZombie/EECS581Project/wiki/God:-Malacathe)
 * [Plutamon](https://github.com/JayhawkZombie/EECS581Project/wiki/God:-Plutamon)
 * [Thanatos](https://github.com/JayhawkZombie/EECS581Project/wiki/God:-Thanatos)
+
+
+###Misc
+
+The unfinished Ideas can be found [here](https://github.com/JayhawkZombie/EECS581Project/wiki/CharacterIdeas)
