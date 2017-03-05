@@ -20,3 +20,20 @@ She lost a blade that pays her mind,
 
 One edge is cruel, the other kind.
 
+###Other potential lines
+
+One's a ring of mist and wind,
+
+That knows its master, and their end,
+
+She has an eye, not meant for men,
+
+That tracks their virtue and calls it sin.
+
+There is a knife, true blue cruel steel,
+
+With violence makes her dream come real.
+
+A seemless mask, to hide her face,
+
+Upon her wrist, a tattooed ace.
