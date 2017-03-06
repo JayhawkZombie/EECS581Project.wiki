@@ -1,18 +1,13 @@
 Welcome to the EECS581Project wiki!  
 
-##**Save file page: [here](https://github.com/JayhawkZombie/EECS581Project/wiki/Save-File-Format)**
-
 ![SFEngine](https://github.com/JayhawkZombie/EECS581Project/blob/master/SFEngine/Samples/Logos/SFEngineLogo_Dark_Flame_Analogized.png)
 
 Right now our focus is keeping the programming team all on the same page, but we hope in the future to have a wiki dedicated to our fans so they don't have to make their own!   
 ---  
-**SFEngine does multi-threaded resource pooling** ~~Currently, SFML does not have a released version that supports asynchronously loading assets.  SFML's pending 2.4.1 release should contain the feature that allows this.  Until this, SFEngine will use SMFL built straight off their most recent stable repo state.  Compiled files for this are available here~~  
-As of SFML version 2.4.1, the internal OpenGL contexts for textures is no longer used in SFML (added in [this commit](https://github.com/SFML/SFML/commit/39208efb55dc7d94bb3fc7b393d34115a88924bb)).  As such, no custom build off the master branch of SFML's code is necessary.  The most recent version (2.4.1 as of this writing) is sufficient, and will contain bug fixes not present in the previously used code.  A pre-built version of SFML 2.4.1 for Visual Studio 2015 is available [here](https://www.dropbox.com/s/6gwgmbxgt21wxgd/WINDOWS_2_4_1.zip?dl=0). Instructions for integrating it are avaliable [here](https://github.com/JayhawkZombie/EECS581Project/wiki/Installing-&-Running-The-Engine)   
+**Current version of SFML being used: 2.4.0**  
 ---  
 ##**Important wiki additions**  
-[Encoding/Decoding Objects](https://github.com/JayhawkZombie/EECS581Project/wiki/Object-Encoding-&-Decoding)  
-[Object File Formats](https://github.com/JayhawkZombie/EECS581Project/wiki/Object-File-Format)  
- 
+[Third Party Libraries](https://github.com/JayhawkZombie/EECS581Project/wiki/Third-Party-Libraries)  
 # Engine  
 [Requirements](https://github.com/JayhawkZombie/EECS581Project/wiki/Engine-Requirements)   
 [Using SFML](https://github.com/JayhawkZombie/EECS581Project/wiki/Using-SFML)   
