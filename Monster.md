@@ -1,13 +1,13 @@
-##Abstract
+## Abstract
 The monster class handles all methods corresponding to the monster itself - regardless of what type it is
 
-##Extends
+## Extends
 [FightActor](https://github.com/JayhawkZombie/EECS581Project/wiki/FightActor)
 
-##Dependencies
+## Dependencies
 * [MonsterType](https://github.com/JayhawkZombie/EECS581Project/wiki/MonsterType)
 
-##Member Variables
+## Member Variables
 * int m_generation;
 * Monster m_mother;
 * Monster m_father;
@@ -17,49 +17,49 @@ The monster class handles all methods corresponding to the monster itself - rega
 * int m_physicalAttacks;
 * int m_magicalAttacks;
 
-##Functions
+## Functions
 * getters and setters
 * constructors
 * Taking care of virtual methods from inheriting classes
 
-###BaseDamage
+### BaseDamage
 *Its inherited from the battle actor class
 *Total damage needs to be split three ways
   * 30% elemental
   * 40% Physical/Magical Ratio Based
   * 30% Tree Placement Based
 
-##Design principles
+## Design principles
 Design principles are there to guide the development of the class
 
-###Battle Principle 1: 4-hit rule for low levels
+### Battle Principle 1: 4-hit rule for low levels
 All other things being equal, at level x, 1<=x<=5, a level x monster should kill another level x monster in four hits
 
-###Battle Principle 2: 3-hit rule for low-level advantage
+### Battle Principle 2: 3-hit rule for low-level advantage
 All other things being equal, A level y=x+1 should kill a level x in three hits
 
-###Battle Principle 3: 8-hit rule for high-level, same physical-magical ratio
+### Battle Principle 3: 8-hit rule for high-level, same physical-magical ratio
 All other things being equal, at level z, z>5 (stage 2 and higher monsters), a monster should kill a fellow level z monster in 8 hits if they have the same physical-magical association (physical vs physical or balanced vs balanced or magical vs magical)
 
-###Battle Principle 4: 6-hit rule for high-level, same ration
+### Battle Principle 4: 6-hit rule for high-level, same ration
 All other things being equal, at level m=z+1, a monster should kill a fellow level z monster in 6 hits if they have the same physical-magical association.
 
-###Battle Principle 5: Elemental Dominance outweighs tempo advantage
+### Battle Principle 5: Elemental Dominance outweighs tempo advantage
 All other things being equal, even with a tempo disadvantage, an elementally-dominant monster should win an equally-leveled matchup
 
-###Leveling Principle 1: Monsters Level Faster
+### Leveling Principle 1: Monsters Level Faster
 Monsters level 25% faster than humans to balance level cap
 
-###Leveling Principle 2: Monsters have level cap
+### Leveling Principle 2: Monsters have level cap
 Monsters will have a level cap of generation*10
 
-###Leveling Principle 3a: Type Changing
+### Leveling Principle 3a: Type Changing
 Monsters will evolve into new Types at levels 5 (to adolescent), 15(to adult) and 25(to elder)
 
-###Leveling Principle 3b: P/M ratio
+### Leveling Principle 3b: P/M ratio
 When choosing a new type, the Monsters P/M ratio will be taken into account, if possible
 
-###Leveling Principle 5: Health and Magic Leveling
+### Leveling Principle 5: Health and Magic Leveling
 fifty percent of the leveling for health and magic will be based on the monster types' position in the tree
 
 |Multipliers|    |     |    |
@@ -90,28 +90,28 @@ Ratio is calculated by (numMagicalAttacks)/(numMagicalAttacks+numPhysicalAttacks
 |MP .6<=r<.9| 1.2| 1.35|  1.5| 1.65|
 |MP r>=.9   | 1.3|  1.5|  1.7|  1.9|
 
-###Elemental Damage Principle 0:
+### Elemental Damage Principle 0:
 Should a source trigger multiple elemental principles, the effects stack
 
-###Elemental Damage Principle 1:
+### Elemental Damage Principle 1:
 Monsters receive +20% damage from sources dominating their primary element
 
-###Elemental Damage Principle 2:
+### Elemental Damage Principle 2:
 Monsters receive +10% damage from sources dominating their secondary element
 
-###Elemental Damage Principle 3:
+### Elemental Damage Principle 3:
 Monsters receive -20% damage from their primary element
 
-###Elemental Damage Principle 4:
+### Elemental Damage Principle 4:
 Monsters receive -10% damage from their secondary element
 
-###Elemental Damage Principle 5:
+### Elemental Damage Principle 5:
 Monsters receive -10% damage from the element dominated by their primary element
 
-###Elemental Damage Principle 6:
+### Elemental Damage Principle 6:
 Monsters receive -5% damage from the element dominated by their secondary element
 
-###Elemental Damage Multiplier Table
+### Elemental Damage Multiplier Table
 From the above principles, we construct a table
 
 |Secondary|Primary| | | |
@@ -122,5 +122,5 @@ From the above principles, we construct a table
 |ElementIsDominated|.9|1|1.3|1.1|
 |None|.8|.9|1.2|0|
 
-##JavaVersion
+## JavaVersion
 The old [Java Version](https://github.com/austinBailey5624/MonsterMaster/blob/master/MonsterMaster/src/ver0/Monster.java) Didn't do much and had a lot of extra stuff that wasn't used, but feel free to look at it if you are lost!
