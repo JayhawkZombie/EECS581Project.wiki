@@ -1,14 +1,14 @@
-##Extends 
+## Extends 
 does not derive from a parent function
 
-##Dependencies
+## Dependencies
 Before Battle can work properly, it needs 
 * Skill
 * Party
 * FightActor
 to be working properly
 
-##Member Variables
+## Member Variables
 * Party m_allies
     * array of 4 for allies
 * Party m_enemies
@@ -17,7 +17,7 @@ to be working properly
 * bool m_canEscape
  * This boolean controls if the allies can escape
 
-##Functions
+## Functions
 * int run()
   * run is the encapsulating method that calls all of the other methods and determines whose turn it is, etc
   * When you call battle, you return an int run() which will hold the whole battle
@@ -75,5 +75,5 @@ determines move order. Turn order alternates between the Allies and the Enemies.
 Charles asked that I link the old java version, and I will but I would also like to say that it is not an example of great coding, and I didn't write it. Our Battle class should be modular so its easy to read and were dealing with teams of enemies, not just a single enemy on a different enemy, but if you want to look at it, here's the link:
 [Old Version](https://github.com/austinBailey5624/GenericRPGConsole/blob/master/GenericRPG/src/ver0/Battle.java)
 
-##Future Plans
+## Future Plans
 After the battlequeue is implemented, if we have time I'd like to extend the battle class to allow for faster characters to attack more quickly than slower characters, and allow larger teams to have a cooresponding advantage over smaller groups (because using the Queue way with one v four allows the one four turns per the four's four turns, which doesn't make sense) An example of a game utilizing this approach if you dont understand what I mean is here: [Monster's Den](http://www.kongregate.com/games/garin/monsters-den-chronicles?acomplete=monsters+den)
