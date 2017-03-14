@@ -1,10 +1,10 @@
-#Derived Class
+## Derived Class
 * No Derived Class
 
-#Dependencies
+## Dependencies
 * None
 
-#Member Variables
+## Member Variables
 * int m_content[30]
   * This array holds the damage done by each of the elements for each attack. The elements are stored like this
   * [0] = Fire
@@ -65,13 +65,13 @@
     * ignores (15+intenstiy)% of dark damage
   * This array holds the status damage done by each attack. The text file corresponding to what each status does can be found here: [Statuses](https://github.com/austinBailey5624/MonsterMaster/blob/master/StatusLookup.txt)
 
-#Functions
+## Functions
 Just Constructor/Destructor/Getters/Setters
 
-#Cooresponding Java File
+## Corresponding Java File
 None
 
-#Future Plans
+## Future Plans
 None
 -----
 [Home](https://github.com/JayhawkZombie/EECS581Project/wiki/Home)
