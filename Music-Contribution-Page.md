@@ -35,12 +35,12 @@ Please keep in mind, that the game team has no idea about music- all of the dire
 
 |Request|Description|Priority|Usage|Desired Length(min:sec)|Loops?|CompletedBy|
 |-------|-----------|--------|-----|-----------------------|------|-----------|
-|Main Menu Theme| A calm or dramatic theme to play during the display of the main menu. Main menu viewable at: [Main menu](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgICZ_YnsCQw/view)|1|Demo|not shorter than 1:30, not longer than 5|Yes|N/A|
-|Intro Sequence|An exciting intro sequence to play briefly while the prophecy is displayed to the player|1|Demo|15sec|No|N/A|
-|OakTree Theme|Oaktree is the main setting for the game, its a rather small quiet forest town, feel free to experiment, but we'd prefer the tempo to be rather slow|1|Demo|not shorter than 1:30, not longer than 5|Yes|N/A|
+|Main Menu Theme| A calm or dramatic theme to play during the display of the main menu. Main menu viewable at: [Main menu](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgICZ_YnsCQw/view)|1|Demo|not shorter than 1:30, not longer than 5|Yes|Assigned to Shelby|
+|Intro Sequence|An exciting intro sequence to play briefly while the prophecy is displayed to the player|1|Demo|15sec|No|Assigned to Shelby|
+|OakTree Theme|Oaktree is the main setting for the game, its a rather small quiet forest town, feel free to experiment, but we'd prefer the tempo to be rather slow|1|Demo|not shorter than 1:30, not longer than 5|Yes|Assigned to Shelby|
 |Razoer Theme|Razoer is the main enemy of the demo, we already have an idea for the song we want: [RazoerTheme](https://soundcloud.com/spectretech/11-29-16-first-orchestral-1)|1|Demo|~1min|No|~ConnerWelch|
-|Church Theme|One of the tasks assigned to the main character is to secure a blessing from [Michael](https://github.com/JayhawkZombie/EECS581Project/wiki/Character:-Michael) at the [Church](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgIDjyt2uCQw/view)|2|Demo(probably)|not shorter than 30sec, not longer than 3min|Yes|N/A|
-|Mystic Theme| [Brahm](https://github.com/JayhawkZombie/EECS581Project/wiki/Character:-Brahm) is the town storyteller and mystic, we're looking for kind of a calm magic feel if possible|2|Demo(probably)|not shorter than 30sec, not longer than 3min|Yes|N/A|
+|Church Theme|One of the tasks assigned to the main character is to secure a blessing from [Michael](https://github.com/JayhawkZombie/EECS581Project/wiki/Character:-Michael) at the [Church](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgIDjyt2uCQw/view)|2|Demo(probably)|not shorter than 30sec, not longer than 3min|Yes|Assigned to Connoor|
+|Mystic Theme| [Brahm](https://github.com/JayhawkZombie/EECS581Project/wiki/Character:-Brahm) is the town storyteller and mystic, we're looking for kind of a calm magic feel if possible|2|Demo(probably)|not shorter than 30sec, not longer than 3min|Yes|Assigned to Connor|
 |Cemetary Theme| The player travels to the Cemetary as part of the plot, something slow and sad would be good|2|Demo(probably|not shorter than 30sec not longer than 3 min|Yes|N/A|
 |Battle Theme|Hopefully we can use Austin's "Dancing" Guitar riff, but if you have a better idea, by all means, add it! This track should be fast paced and exciting|2|Demo(probably)|Not shorter than 1:30, not longer than 5min|Yes|N/A|
 |Forest Theme|We would like to have a forest map Dungeoney thing in the demo, but its not as important as Oaktree. If you have any ideas, were looking for something slowish and magical(possibly)|3|Demo(Hopefully)|not shorter than 2:30, not longer than 5min|Yes|N/A|
@@ -49,6 +49,7 @@ Please keep in mind, that the game team has no idea about music- all of the dire
 |Hammer Smash Sound effect| A sound like a hammer blow|3|Demo(Hopefully)|~1sec|No|N/A|
 |Generic Magic Sound effect| Go where ever you want with this one|3|Demo(Hopefully)|~1sec|No|N/A|
 |Arrow Twang|The sound effect used when a bow is fired|4|Demo(If Completed)|~1sec|No|N/A|
+|Success Jingle|The sound that happens after a victory
 |Shop Theme(s)|There are 4 shops (Inn, Weapons, Armor, Items) and we could just play Oaktree Theme over them, but if you have an idea for a generic Shop Theme or a specific theme for a Shop Type, by all means submit it!|4|Demo(If Completed)|~1sec|No|N/A|
 |Syno CharacterTheme| [Syno](https://github.com/JayhawkZombie/EECS581Project/wiki/Character:-Syno) is this crazy wizard in the forest that is trying to open the entrance to the cave- if he had a theme it would be magicalish like MysticTheme but different|4|Demo(If Completed)|~30sec|Yes|N/A|
 |[Pyro Skill](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgICRwLG5Cgw/view) Sound| This sound will be generically used for all of the Fire/Fire MonsterSkills.|5|Demo|~1sec|No|N/A|
