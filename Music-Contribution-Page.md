@@ -1,19 +1,19 @@
-###Abstract
+### Abstract
 This page is to help the music team be organized and communicate with the game team - to formalize the requests of the game team and standardize the attributes desired in the corresponding music request.
 
-###Intro
+### Intro
 
 First, let me thank you guys so much for your willingness to contribute, whatever time and effort you contribute will be greatly appreciated. I've tried to order the 'music requests' by the priority they have in the game, to make it easy to prioritize what the game needs. To help with the priority, I've added a column that indicates if the task is going to be included in the demo due 4-29-2017, and if so when we need it by. That being said, if you have an idea for something feel free to experiment! If you have an idea for a game component or music piece, feel free to message me, and I'll try and incorporate it.
 
-###Services Payment
+### Services Payment
 
 It's hard to envision a future where the game is a marketable product at this early stage, however, should this become an enterprise, your contribution will not be forgotten, as 20-30% of the potential games earnings will be allocated to the music assets, split as fairly as possible between all contributors. That is to say, if we make any money off of your contribution, you will be compensated.
 
-###No Pressure!
+### No Pressure!
 
 We on the game team greatly appreciate all of the contributions made by the music team. However, if you are too busy to contribute, or something comes up preventing you from completing a track, rest assured that there will be no resentment on the part of the game team - we feel that in a worst-case scenario we will be able to complete the project with free music from sites like opengameart.org - although we ask that you give us as early a heads-up as possible if you are unable to finish a request you have chosen to work on by the deadline we need it by.
 
-###File Format
+### File Format
 
 Because we are using the SFML libraries, we can run the following formats:
 
@@ -23,15 +23,15 @@ Because we are using the SFML libraries, we can run the following formats:
 
 Others may not be compatible with the current state of the engine
 
-###DeadLines
+### DeadLines
 
 All of the stuff we need for the demo, we would like by 4/12 so our sound tech can have 2 weeks to implement them by our project deadline 4/26. If you can't make a deadline, please let us know by 4/5 or so so we can make other arrangements. Thank you for your support!
 
-###Notice: Game Designers don't know music
+### Notice: Game Designers don't know music
 
 Please keep in mind, that the game team has no idea about music- all of the directions/descriptions listed are purely suggestions, if you have a better idea, Go for it!
 
-###Requests
+### Requests
 
 |Request|Description|Priority|Usage|Desired Length(min:sec)|Loops?|CompletedBy|
 |-------|-----------|--------|-----|-----------------------|------|-----------|
@@ -92,6 +92,6 @@ Please keep in mind, that the game team has no idea about music- all of the dire
 |[Betrayer](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgIDp6ebMCww/view)| Think scary and satanic|6|Demo|~1sec|No|N/A|
 |[Umbral](http://www.piskelapp.com/p/agxzfnBpc2tlbC1hcHByEwsSBlBpc2tlbBiAgICZhpbnCww/view)| Think quiet and forboding|5|Demo|~1sec|No|N/A|
 
-###Additional Thanks
+### Additional Thanks
 
 Thank you guys so much for your help and contributions- without you the game may not have sound at all- or at least we would have to rely on all of that free stuff from freeGameArt.org. Thank you again!
