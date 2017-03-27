@@ -6,30 +6,30 @@ Right now our focus is keeping the programming team all on the same page, but we
 ---  
 **Current version of SFML being used: 2.4.0**  
 ---  
-##**Important wiki additions**  
+## **Important wiki additions**  
 [Third Party Libraries](https://github.com/JayhawkZombie/EECS581Project/wiki/Third-Party-Libraries)  
 # Engine  
 [Requirements](https://github.com/JayhawkZombie/EECS581Project/wiki/Engine-Requirements)   
 [Using SFML](https://github.com/JayhawkZombie/EECS581Project/wiki/Using-SFML)   
 [Using/Running The Engine](https://github.com/JayhawkZombie/EECS581Project/wiki/Installing-&-Running-The-Engine)  
-##Base Classes  
+## Base Classes  
 * [BaseEngineInterface](https://github.com/JayhawkZombie/EECS581Project/wiki/BaseEngineInterface)  
 * [BaseUIElement](https://github.com/JayhawkZombie/EECS581Project/wiki/BaseUIElement)  
 
-##Event Handling  
+## Event Handling  
 * [EventHandler](https://github.com/JayhawkZombie/EECS581Project/wiki/EventHandler)  
 
-##Rendering  
+## Rendering  
 * [Rendering](https://github.com/JayhawkZombie/EECS581Project/wiki/Rendering)  
 * [Lighting](https://github.com/JayhawkZombie/EECS581Project/wiki/Lighting-System)  
 
-##Resource Management  
+## Resource Management  
 * [Resource Manager](https://github.com/JayhawkZombie/EECS581Project/wiki/Resource-Manager)  
 
-##Game Loop
+## Game Loop
 * [Main Game Loop](https://github.com/JayhawkZombie/EECS581Project/wiki/Main-Game-Loop)  
 
-##UI    
+## UI    
 * [ClickButton](https://github.com/JayhawkZombie/EECS581Project/wiki/ClickButton)
 
 
@@ -37,13 +37,13 @@ Right now our focus is keeping the programming team all on the same page, but we
 
 # Game Mechanics
 
-##Fight Classes
+## Fight Classes
 * [Battle](https://github.com/JayhawkZombie/EECS581Project/wiki/Battle)
 * [FightActor](https://github.com/JayhawkZombie/EECS581Project/wiki/FightActor)
 * [Damage](https://github.com/JayhawkZombie/EECS581Project/wiki/Damage)
 * [Skill](https://github.com/JayhawkZombie/EECS581Project/wiki/Skill)
 
-##Character Classes
+## Character Classes
 * [RPGActor](https://github.com/JayhawkZombie/EECS581Project/wiki/RPGActor)
 * [HumanActor](https://github.com/JayhawkZombie/EECS581Project/wiki/HumanActor)
   * [MainCharacter](https://github.com/JayhawkZombie/EECS581Project/wiki/MainCharacter)
@@ -52,7 +52,7 @@ Right now our focus is keeping the programming team all on the same page, but we
 * [Party](https://github.com/JayhawkZombie/EECS581Project/wiki/Party): Contains 4 FightActors
 * [Conversation](https://github.com/JayhawkZombie/EECS581Project/wiki/Conversation)
 
-##Item Classes
+## Item Classes
 * [Item](https://github.com/JayhawkZombie/EECS581Project/wiki/Item)
   * [Weapon](https://github.com/JayhawkZombie/EECS581Project/wiki/Weapon)
   * [Armor](https://github.com/JayhawkZombie/EECS581Project/wiki/Weapon)
@@ -60,16 +60,16 @@ Right now our focus is keeping the programming team all on the same page, but we
   * [QuestItem](https://github.com/JayhawkZombie/EECS581Project/wiki/QuestItem) : Dead link to be implemented later
 * [Shop](https://github.com/JayhawkZombie/EECS581Project/wiki/Shop)
 
-##Monster Classes
+## Monster Classes
 * [Monster](https://github.com/JayhawkZombie/EECS581Project/wiki/Monster)
 * [MonserType](https://github.com/JayhawkZombie/EECS581Project/wiki/MonsterType)
 
-##Travel Classes
+## Travel Classes
 * [Terrain](https://github.com/JayhawkZombie/EECS581Project/wiki/Terrain)
 * [Map](https://github.com/JayhawkZombie/EECS581Project/wiki/Map)
 
 ***
-#Game Assets
+# Game Assets
 * [Characters](https://github.com/JayhawkZombie/EECS581Project/wiki/CharacterAssets)
 * [Items](https://github.com/JayhawkZombie/EECS581Project/wiki/ItemAssets)
 * [Monsters](https://github.com/JayhawkZombie/EECS581Project/wiki/MonsterAssets)
