@@ -1,10 +1,19 @@
-##How to Install/Run the Engine
+## How to Install/Run the Engine
 
 ---  
 
 This is is pre-pre-pre-pre-alpha.  If you feel so daring, you can do the following to install it.  
 
 ---  
+
+The following Third-Party libraries are used:  
+*  [SFML](https://www.sfml-dev.org/)  
+*  [Thor](http://www.bromeon.ch/libraries/thor/)  
+*  [Aurora](http://www.bromeon.ch/libraries/aurora/index.html)  
+*  [Selba Ward](https://github.com/Hapaxia/SelbaWard)  
+*  [JsonCPP](https://github.com/open-source-parsers/jsoncpp)  
+*  [Cereal](http://uscilab.github.io/cereal/)  
+*  [Chaiscript](http://chaiscript.com/)  
 
 You will need SFML present on your system if you wish to compile the source code, and you will need a compiler compliant with the C++14 specification.  So...don't use Borland or DevC++.  GCC(with either MinGW or TDM)/VisualStudio are what I'd recommend, and those are the only binaries distributed by the SFML devs.  
 You will also need a video card compliant with OpenGL 3.5  
