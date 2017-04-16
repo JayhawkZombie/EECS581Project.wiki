@@ -15,6 +15,8 @@ Right now our focus is keeping the programming team all on the same page, but we
 [Classes](https://github.com/JayhawkZombie/EECS581Project/wiki/Classes)  
 [Handling Events](https://github.com/JayhawkZombie/EECS581Project/wiki/Event-Handling)  
 [Reacting to User Events](https://github.com/JayhawkZombie/EECS581Project/wiki/Reacting-to-User-events)  
+[Timed Action Sequencing](https://github.com/JayhawkZombie/EECS581Project/wiki/Timed-Sequences)  
+
 ***
 
 # Game Mechanics
