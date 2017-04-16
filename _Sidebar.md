@@ -12,6 +12,8 @@ Engine
   - [BaseEngineInterface](https://github.com/JayhawkZombie/EECS581Project/wiki/BaseEngineInterface)  
   - [BaseUIElement] - No internal UI library exists at this point    
 * Event Handling   
+  - [Handling Events](https://github.com/JayhawkZombie/EECS581Project/wiki/Event-Handling)  
+  - [Reacting to User Events](https://github.com/JayhawkZombie/EECS581Project/wiki/Reacting-to-User-events)  
   - [EventHandler](https://github.com/JayhawkZombie/EECS581Project/wiki/EventHandler)   
 * Rendering  
   - [Rendering](https://github.com/JayhawkZombie/EECS581Project/wiki/Rendering)  
