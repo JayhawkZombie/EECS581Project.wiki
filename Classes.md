@@ -32,3 +32,8 @@ In `SFEngine > Source > Headers > Level > BasicLevel.h`
 This is the base level class from which custom levels are derived.  See [Level](https://github.com/JayhawkZombie/EECS581Project/wiki/Level)  
 
 
+#### Timed Sequences  
+In `SFEngine > Source > Headers > Time > TimedSequence.h`  
+This class allows the queuing up of time-based actions, which are particularly useful for cut-scenes. See [Timed Sequences](https://github.com/JayhawkZombie/EECS581Project/wiki/Timed-Sequences)  
+
+
