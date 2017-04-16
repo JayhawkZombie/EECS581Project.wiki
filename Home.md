@@ -4,7 +4,7 @@ Welcome to the EECS581Project wiki!
 
 Right now our focus is keeping the programming team all on the same page, but we hope in the future to have a wiki dedicated to our fans so they don't have to make their own!   
 ---  
-**Current version of SFML being used: 2.4.0**  
+**Current version of SFML being used: 2.4.2 (please update your local SFML build)**  
 ---  
 ## **Important wiki additions**  
 [Third Party Libraries](https://github.com/JayhawkZombie/EECS581Project/wiki/Third-Party-Libraries)  
