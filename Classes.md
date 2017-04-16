@@ -18,3 +18,9 @@ This is the core engine class, and you should not alter this unless you understa
 In `SFEngine > Source > Headers > Level > LevelObject.h`  
 This is the class from which most interactive objects are derived.  The containers in the `Level` class are polymorphic and store points to instances of `LevelObject`'s.  See [LevelObject](https://github.com/JayhawkZombie/EECS581Project/wiki/LevelObject)  
 
+#### Level  
+##### BasicLevel  
+In `SFEngine > Source > Headers > Level > BasicLevel.h`  
+This is the base level class from which custom levels are derived.  See [Level](https://github.com/JayhawkZombie/EECS581Project/wiki/Level)  
+
+
