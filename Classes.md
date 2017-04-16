@@ -8,5 +8,13 @@ These classes are meant to be derived from so that you can implement your own cu
 
 #### BaseEngineInterface  
 In `SFEngine > Source > Headers > Engine > BaseEngineInterface.h`  
-This class is the lowest-level, most abstract interface to the engine.  Everything the engine interfaces ultimately derives from this.  
+This class is the lowest-level, most abstract interface to the engine.  Everything the engine interfaces ultimately derives from this.  See [BaseEngineInterface](https://github.com/JayhawkZombie/EECS581Project/wiki/BaseEngineInterface)  
+
+#### Engine  
+In `SFEngine > Source > Headers > Engine > Engine.h`  
+This is the core engine class, and you should not alter this unless you understand how it works.  Nevertheless, it will be documented so extending it is easier.  See [Engine](https://github.com/JayhawkZombie/EECS581Project/wiki/Engine)  
+
+#### LevelObject  
+In `SFEngine > Source > Headers > Level > LevelObject.h`  
+This is the class from which most interactive objects are derived.  The containers in the `Level` class are polymorphic and store points to instances of `LevelObject`'s.  See [LevelObject](https://github.com/JayhawkZombie/EECS581Project/wiki/LevelObject)  
 
