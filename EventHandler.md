@@ -1,10 +1,10 @@
-##EventHandler  
+## EventHandler  
 ---  
 EventHandler is the class in the Engine directly responsible for handling events (hence the name).  
 
 The class contains a set of member methods, which the engine can call directly, and a set of function pointers, which can be rebound to invoke custom behavior.  
 
-###Methods  
+### Methods  
 void BindCallback(Events type, function_pointer)  
 There are 4 of these methods, each of which takes a function pointer of a different signature  
 
