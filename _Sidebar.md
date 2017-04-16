@@ -7,6 +7,7 @@ Engine
 * Main Engine  
   - [SFEngine](https://github.com/JayhawkZombie/EECS581Project/wiki/Engine)
   - [Main Game Loop](https://github.com/JayhawkZombie/EECS581Project/wiki/Main-Game-Loop)  
+  - [Exceptions](https://github.com/JayhawkZombie/EECS581Project/wiki/Exceptions)  
 * Base Classes  
   - [BaseEngineInterface](https://github.com/JayhawkZombie/EECS581Project/wiki/BaseEngineInterface)  
   - [BaseUIElement] - No internal UI library exists at this point    
