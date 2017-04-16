@@ -12,26 +12,7 @@ Right now our focus is keeping the programming team all on the same page, but we
 [Requirements](https://github.com/JayhawkZombie/EECS581Project/wiki/Engine-Requirements)   
 [Using SFML](https://github.com/JayhawkZombie/EECS581Project/wiki/Using-SFML)   
 [Using/Running The Engine](https://github.com/JayhawkZombie/EECS581Project/wiki/Installing-&-Running-The-Engine)  
-## Base Classes  
-* [BaseEngineInterface](https://github.com/JayhawkZombie/EECS581Project/wiki/BaseEngineInterface)  
-* [BaseUIElement](https://github.com/JayhawkZombie/EECS581Project/wiki/BaseUIElement)  
-
-## Event Handling  
-* [EventHandler](https://github.com/JayhawkZombie/EECS581Project/wiki/EventHandler)  
-
-## Rendering  
-* [Rendering](https://github.com/JayhawkZombie/EECS581Project/wiki/Rendering)  
-* [Lighting](https://github.com/JayhawkZombie/EECS581Project/wiki/Lighting-System)  
-
-## Resource Management  
-* [Resource Manager](https://github.com/JayhawkZombie/EECS581Project/wiki/Resource-Manager)  
-
-## Game Loop
-* [Main Game Loop](https://github.com/JayhawkZombie/EECS581Project/wiki/Main-Game-Loop)  
-
-## UI    
-* [ClickButton](https://github.com/JayhawkZombie/EECS581Project/wiki/ClickButton)
-
+[Classes](https://github.com/JayhawkZombie/EECS581Project/wiki/Classes)  
 
 ***
 
