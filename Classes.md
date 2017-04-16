@@ -14,6 +14,10 @@ This class is the lowest-level, most abstract interface to the engine.  Everythi
 In `SFEngine > Source > Headers > Engine > Engine.h`  
 This is the core engine class, and you should not alter this unless you understand how it works.  Nevertheless, it will be documented so extending it is easier.  See [Engine](https://github.com/JayhawkZombie/EECS581Project/wiki/Engine)  
 
+#### Exceptions  
+In `SFEngine > Source > Headers > Exceptions > Exceptions.h`  
+The engine's internal exception classes are defined here.  Unless an exception is thrown by the standard library, all caution is taken to only throw exception wrapped using this class to provide detailed descriptions and exception traces.  See [Exceptions](https://github.com/JayhawkZombie/EECS581Project/wiki/Exceptions)  
+
 #### LevelObject  
 In `SFEngine > Source > Headers > Level > LevelObject.h`  
 This is the class from which most interactive objects are derived.  The containers in the `Level` class are polymorphic and store points to instances of `LevelObject`'s.  See [LevelObject](https://github.com/JayhawkZombie/EECS581Project/wiki/LevelObject)  
