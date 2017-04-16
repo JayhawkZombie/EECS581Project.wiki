@@ -9,7 +9,7 @@ Engine
   - [Main Game Loop](https://github.com/JayhawkZombie/EECS581Project/wiki/Main-Game-Loop)  
 * Base Classes  
   - [BaseEngineInterface](https://github.com/JayhawkZombie/EECS581Project/wiki/BaseEngineInterface)  
-  - [BaseUIElement](https://github.com/JayhawkZombie/EECS581Project/wiki/BaseUIElement)  
+  - [BaseUIElement] - No internal UI library exists at this point    
 * Event Handling   
   - [EventHandler](https://github.com/JayhawkZombie/EECS581Project/wiki/EventHandler)   
 * Rendering  
