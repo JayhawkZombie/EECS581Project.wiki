@@ -14,6 +14,10 @@ This class is the lowest-level, most abstract interface to the engine.  Everythi
 In `SFEngine > Source > Headers > Engine > Engine.h`  
 This is the core engine class, and you should not alter this unless you understand how it works.  Nevertheless, it will be documented so extending it is easier.  See [Engine](https://github.com/JayhawkZombie/EECS581Project/wiki/Engine)  
 
+#### UserEvent  
+In `SFEngine > Source > Headers > Events > UserEvent.h`  
+This is a wrapper for events coming in from SFML.  It is wrapped in an attempt to pull away from SFML-specific implementations and maintain a common interface in the event that the SFML event interface changes in the future.  See [Reacting to User events](https://github.com/JayhawkZombie/EECS581Project/wiki/Reacting-to-User-events)  
+
 #### Exceptions  
 In `SFEngine > Source > Headers > Exceptions > Exceptions.h`  
 The engine's internal exception classes are defined here.  Unless an exception is thrown by the standard library, all caution is taken to only throw exception wrapped using this class to provide detailed descriptions and exception traces.  See [Exceptions](https://github.com/JayhawkZombie/EECS581Project/wiki/Exceptions)  
