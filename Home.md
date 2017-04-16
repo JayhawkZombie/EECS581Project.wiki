@@ -13,7 +13,8 @@ Right now our focus is keeping the programming team all on the same page, but we
 [Using SFML](https://github.com/JayhawkZombie/EECS581Project/wiki/Using-SFML)   
 [Using/Running The Engine](https://github.com/JayhawkZombie/EECS581Project/wiki/Installing-&-Running-The-Engine)  
 [Classes](https://github.com/JayhawkZombie/EECS581Project/wiki/Classes)  
-
+[Handling Events](https://github.com/JayhawkZombie/EECS581Project/wiki/Event-Handling)  
+[Reacting to User Events](https://github.com/JayhawkZombie/EECS581Project/wiki/Reacting-to-User-events)  
 ***
 
 # Game Mechanics
