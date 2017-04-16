@@ -1,32 +1,11 @@
-##Rendering  
+## Rendering  
 ---  
-The framework contains a number of methods for rendering.  Every method internally calls down to `RenderSFDrawable`, since every primitive being rendered here derives from that class.  
+For levels:  
 
-Inside the namespace are the methods:  
+`void RenderOnTexture(std::shared_ptr<sf::RenderTexture> Texture)` will be called.  Using that, render your objects.  
 
-    Render::RenderText(sf::Text *ptr)  
-    Render::RenderShape(sf::Shape *ptr)  
-    Render::RenderVertices(sf::VertexArray *ptr)  
-    Render::RenderSprite(sf::Sprite *ptr)  
-    Render::RenderSFDrawable(sf::Drawable *ptr)  
+For other classes:  
 
-Each method also contains a different version with a second parameter taking a sf::FloatRect with the clipping bounds for the object to be rendered  
+`void Render(std::shared_ptr<sf::RenderTarget> Target)` will be called.  Using that, render your primitives (ie Sprite, RectangleShape, VertexArray, etc).  
 
-    Render::RenderText(sf::Text *ptr, const sf::FloatRect &bounds)  
-    Render::RenderShape(sf::Shape *ptr, const sf::FloatRect &bounds)   
-    Render::RenderVertices(sf::VertexArray *ptr, const sf::FloatRect &bounds)  
-    Render::RenderSprite(sf::Sprite *ptr, const sf::FloatRect &bounds)  
-    Render::RenderSFDrawable(sf::Drawable *ptr, const sf::FloatRect &bounds)  
-
-To utilize these methods, include the `SFEngine/Source/Headers/Render/Render.h` file, and pass a pointer to the primitive that you wish to draw.  For example:  
-
-    sf::RectangleShape myShape;  
-    //...Do stuff, set its size, color, etc
-    Render::RenderShape(&myShape);  
-
-You can set a bounding box, so that the element does not get drawn outside of that rectangular region  
-
-    sf::RectangleShapy myShape;
-    sf::FloatRect myBounds(100 /*Left*/, 100 /*Top*/, 200 /*Height*/, 400 /*Width*/);
-    ///Do stuff
-    Render::RenderShape(&myShape, myBounds);  
+We will not provide tutorials on drawing SFML primitives here.  See the [SFML Tutorials](https://www.sfml-dev.org/tutorials/2.4/) for that.
