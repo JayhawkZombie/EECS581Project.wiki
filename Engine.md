@@ -1,7 +1,8 @@
-## SFEngine  
+## SFEngine    
 ---  
-This the main Engine class.  
+`class SFEngine` in `SFEngine > Source > Headers > Engine > Engine.h`  
 
+This the main Engine class.  
 The Engine class contains the main logic to handle control flow, timing, window management, and thread execution.  
 
 _**Construction**_  
