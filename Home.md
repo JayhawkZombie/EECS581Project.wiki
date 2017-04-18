@@ -16,6 +16,7 @@ Right now our focus is keeping the programming team all on the same page, but we
 [Handling Events](https://github.com/JayhawkZombie/EECS581Project/wiki/Event-Handling)  
 [Reacting to User Events](https://github.com/JayhawkZombie/EECS581Project/wiki/Reacting-to-User-events)  
 [Timed Action Sequencing](https://github.com/JayhawkZombie/EECS581Project/wiki/Timed-Sequences)  
+[Messaging](https://github.com/JayhawkZombie/EECS581Project/wiki/Messaging)  
 
 ***
 
