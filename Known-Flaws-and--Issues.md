@@ -1,4 +1,4 @@
-## Known Flaws / Issues  
+## Known Flaws and Issues  
 ---  
 
 Page used to document known flaws in algorithms or issues hindering games 
