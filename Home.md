@@ -9,6 +9,7 @@ Right now our focus is keeping the programming team all on the same page, but we
 ## **Important wiki additions**  
 [Third Party Libraries](https://github.com/JayhawkZombie/EECS581Project/wiki/Third-Party-Libraries)  
 # Engine  
+[**Known Issues**](https://github.com/JayhawkZombie/EECS581Project/wiki/Known-Flaws-and--Issues)  
 [Requirements](https://github.com/JayhawkZombie/EECS581Project/wiki/Engine-Requirements)   
 [Using SFML](https://github.com/JayhawkZombie/EECS581Project/wiki/Using-SFML)   
 [Using/Running The Engine](https://github.com/JayhawkZombie/EECS581Project/wiki/Installing-&-Running-The-Engine)  
