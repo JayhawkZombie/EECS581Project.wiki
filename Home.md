@@ -1,15 +1,21 @@
-Welcome to the EECS581Project wiki!  
+# Welcome to the SFEngine wiki!  
 
-![SFEngine](https://github.com/JayhawkZombie/EECS581Project/blob/master/SFEngine/Samples/Logos/SFEngineLogo_Dark_Flame_Analogized.png)
+![SFEngine](https://github.com/JayhawkZombie/EECS581Project/blob/master/SFEngine/Samples/Logos/SFEngineLogo_Dark_Flame_Analogized.png)  
+---  
 
 Right now our focus is keeping the programming team all on the same page, but we hope in the future to have a wiki dedicated to our fans so they don't have to make their own!   
+
 ---  
+
 **Current version of SFML being used: 2.4.2 (please update your local SFML build)**  
+
 ---  
 ## **Important wiki additions**  
 [Third Party Libraries](https://github.com/JayhawkZombie/EECS581Project/wiki/Third-Party-Libraries)  
-# Engine  
+[Threading](https://github.com/JayhawkZombie/EECS581Project/wiki/Threading)  
+##  **Known Issues**  
 [**Known Issues**](https://github.com/JayhawkZombie/EECS581Project/wiki/Known-Flaws-and--Issues)  
+# Engine  
 [Requirements](https://github.com/JayhawkZombie/EECS581Project/wiki/Engine-Requirements)   
 [Using SFML](https://github.com/JayhawkZombie/EECS581Project/wiki/Using-SFML)   
 [Using/Running The Engine](https://github.com/JayhawkZombie/EECS581Project/wiki/Installing-&-Running-The-Engine)  
@@ -18,6 +24,7 @@ Right now our focus is keeping the programming team all on the same page, but we
 [Reacting to User Events](https://github.com/JayhawkZombie/EECS581Project/wiki/Reacting-to-User-events)  
 [Timed Action Sequencing](https://github.com/JayhawkZombie/EECS581Project/wiki/Timed-Sequences)  
 [Messaging](https://github.com/JayhawkZombie/EECS581Project/wiki/Messaging)  
+[Threading](https://github.com/JayhawkZombie/EECS581Project/wiki/Threading)  
 
 ***
 
