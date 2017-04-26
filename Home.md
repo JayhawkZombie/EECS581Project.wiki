@@ -1,5 +1,7 @@
 # Welcome to the SFEngine wiki!  
 
+**This repo is frozen**. The code base has been migrated to a new repo for further development. It will be posted here when the migration is complete.  
+
 ![SFEngine](https://github.com/JayhawkZombie/EECS581Project/blob/master/SFEngine/Samples/Logos/SFEngineLogo_Dark_Flame_Analogized.png)  
 ---  
 
