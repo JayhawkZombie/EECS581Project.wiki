@@ -1,6 +1,6 @@
-##Character Assets
+## Character Assets
 
-###Abstract
+### Abstract
 This page lists the characters that will be involved in the game
 
 * [Axton]
@@ -18,7 +18,7 @@ This page lists the characters that will be involved in the game
 * [Tithonus](https://github.com/JayhawkZombie/EECS581Project/wiki/Character:-Tithonus)
 * [Tom Walker]
 
-###Gods
+### Gods
 These pages list the gods used in the game and their attributes etc
 
 * [Acheron]
@@ -31,6 +31,6 @@ These pages list the gods used in the game and their attributes etc
 * [Thanatos](https://github.com/JayhawkZombie/EECS581Project/wiki/God:-Thanatos)
 
 
-###Misc
+### Misc
 
 The unfinished Ideas can be found [here](https://github.com/JayhawkZombie/EECS581Project/wiki/CharacterIdeas)
