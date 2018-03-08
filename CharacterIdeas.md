@@ -1,14 +1,14 @@
-###Abstract
+## Abstract
 
 This page is for uncompleted character ideas/concepts
 
-##Patient Lawful Evil Character
+## Patient Lawful Evil Character
 
-###Abstract
+### Abstract
 
 An evil guy whose heart is broken that vows revenge
 
-###Associated Poem
+### Associated Poem
 
 When You hear fools speak,
 
@@ -40,13 +40,13 @@ Do not fear that you will leave the balance unpaid,
 
 I will not let you die until I am justly satisfied.
 
-##Vague Teacher
+## Vague Teacher
 
-###Abstract
+### Abstract
 
 I'm thinking like a teacher for the early game that potentially betrays them later
 
-###Quote
+### Quote
 
 Real angels and demons aren't monsters but men,
 
@@ -62,13 +62,13 @@ Fail, and you are as dust.
 
 Worthless and forgotten.
 
-##Insane Paradox
+## Insane Paradox
 
-###Abstract
+### Abstract
 
 This character is longing for something- and he is mad. This may be combined into the mad prophet, not sure yet.
 
-###Quotes
+### Quotes
 
 What do I seek? I seek her.
 
@@ -90,10 +90,10 @@ I tell you neither, instead both;
 
 The death of weak, The seed for growth.
 
-##Young Widower
+## Young Widower
 
-###Associated Poem
-
+### Associated Poem
+ 
 Angry clouds clash 'cross the sky,
 
 The day that summer comes to die.
@@ -122,15 +122,15 @@ He smiles wide, a macabre fake
 
 Each day another living wake
 
-##Suffering hero
+## Suffering hero
 
-###Associated Poem
+### Associated Poem
 
 Love is written, on a ribbon, 
 
 Tied to the knife stabbed in his back.
 
-###Associated Poem 2
+### Associated Poem 2
 
 Without a fraction of the love he's shown,
 
@@ -144,9 +144,9 @@ He yells in rage "I hold the gate"
 
 He dies for love, an envied fate.
 
-##Drunken Fool
+## Drunken Fool
 
-###Quote
+### Quote
 
 There is a game that women play,
 
