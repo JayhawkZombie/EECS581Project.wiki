@@ -1,4 +1,4 @@
-##Abstract
+## Abstract
 Lady Lackless is the duchess of Newaven, and is called so because she is so rich she is said to lack for nothing. This is revealed to be false upon meeting her and working for her- her wealth has become like a prison. She asks you to retrieve seven things she is missing.
 
 ### Associated Poem
