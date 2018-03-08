@@ -1,5 +1,7 @@
 ## Abstract:
 
+Razoer is a miniboss that was sent by Malorn to burn oaktree. Toward the end of the demo he will enter Oaktree and ignore the player, moving directly towards the church, where he will ask Michael for confession. If the player stands outside the confessional booth, they will hear the below easter egg conversation. Afterwards, Razoer kills Michael, and the destruction of Oaktree begins. John, the main characters brother, and his father mount a last stand- both are killed by Razoer, and the main character is knocked unconscious, thought dead. Later the main character can hunt Razoer aided by Axton, and Razoer can be either forgiven and redeemed (in which case the player has to fight Axton), sent to prison, sided with (in which case again you have to fight Axton) or slain.
+
 ## Story:
 If you enter the church at the end of the episode, if you access the confessional you will overhear a conversation between Michael and Razoer
 
