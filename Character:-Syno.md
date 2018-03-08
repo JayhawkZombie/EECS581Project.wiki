@@ -1,11 +1,14 @@
-##Abstract
+## Abstract
+
 Syno is a researcher who is convinced that he has found a 'WellSpring' of magic in a magic cave. Unfortunately, the cave is locked, and symbol monsters are the key
 
-##Appearance
+## Appearance
+
 Syno is a magical scholar wearing purple robes and a silly hat.
 
-##Conversations
-###IntroConversation
+## Conversations
+
+### IntroConversation
 Goodness me! A stranger this far out into the wilderness? Did you perhaps come here seeking the WellSpring?
 
 *[Yes]: Dearest Me! Another has found the wellspring! What maps did you study? Did you perhaps transpose Manus's famous Magicuium Arcanus Foci with Arch-Mage Hosters Observing the Unseen?
